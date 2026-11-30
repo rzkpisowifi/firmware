@@ -4,13 +4,12 @@ Choose the folder for the exact device model and hardware revision. Each channel
 
 | Device | Hardware revision | Downloads |
 | --- | --- | --- |
-| [Ruijie RG-EW1200G Pro](ruijie_rg-ew1200g-pro-v1.1/) | v1.1 | [Stable](ruijie_rg-ew1200g-pro-v1.1/stable/) · [Beta](ruijie_rg-ew1200g-pro-v1.1/beta/) · [Dev](ruijie_rg-ew1200g-pro-v1.1/dev/) |
+| [Ruijie RG-EW1200G Pro](ruijie_rg-ew1200g-pro-v1.1/) | v1.1 | [Stable](ruijie_rg-ew1200g-pro-v1.1/stable/) · [Beta](ruijie_rg-ew1200g-pro-v1.1/beta/) |
 
 ## Channels
 
 - **Stable** — built from the Portal `stable` branch; recommended for normal use.
 - **Beta** — built from the Portal `beta` branch; for testing upcoming changes.
-- **Dev** — built from the Portal `main` branch; for development and testing.
 
 ## Verify and flash a sysupgrade image
 
