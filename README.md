@@ -46,4 +46,4 @@ Orange Pi images (`rzk-orangepi-*.img.gz`) are SD-card images. They are on the B
 1. Download the image and `sha256sums` from the same folder and run `sha256sum -c sha256sums`. Continue only if it reports `OK`.
 2. For a first install, write the `.img.gz` to a microSD card with balenaEtcher or Raspberry Pi Imager (both accept `.img.gz`), insert it and power on the board.
 3. To upgrade a board that already runs this image, flash it in LuCI or with `sysupgrade` as described above.
-4. The first Ethernet port is the internet (WAN) uplink. A USB Ethernet adapter, if present, becomes the PicoNet guest port.
+4. On boards with a single Ethernet port, that port is the internet (WAN) uplink, and a USB Ethernet adapter becomes the PicoNet guest port.
