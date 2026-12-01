@@ -10,4 +10,4 @@ See the [SD-card and upgrade instructions](../README.md#install-an-sd-card-image
 
 | Channel | Portal build version | SHA-256 |
 | --- | --- | --- |
-| [Beta](beta/) | — | — |
+| [Beta](beta/) | `1.2.7-beta+3fb94df` | `671b66d2d92219f71089973fc2b826aecff7f504ed471a7f7bea5d0dbb881eb2` |
