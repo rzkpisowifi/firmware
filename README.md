@@ -1,24 +1,16 @@
 # RZK Piso WiFi OpenWrt firmware
 
-Choose the folder for the exact device model and hardware revision. Each channel folder contains a firmware image and its SHA-256 checksum.
+Choose the image for the exact device model and hardware revision. Each channel folder contains a firmware image and its SHA-256 checksum.
 
-| Device | Hardware revision | Downloads |
-| --- | --- | --- |
-| [Ruijie RG-EW1200G Pro](ruijie_rg-ew1200g-pro-v1.1/) | v1.1 | [Stable](ruijie_rg-ew1200g-pro-v1.1/stable/) · [Beta](ruijie_rg-ew1200g-pro-v1.1/beta/) |
-| [Orange Pi 2](xunlong_orangepi-2/) | — | [Beta](xunlong_orangepi-2/beta/) (testing) |
-| [Orange Pi One](xunlong_orangepi-one/) | — | [Beta](xunlong_orangepi-one/beta/) (testing) |
-| [Orange Pi PC](xunlong_orangepi-pc/) | — | [Beta](xunlong_orangepi-pc/beta/) (testing) |
-| [Orange Pi PC Plus](xunlong_orangepi-pc-plus/) | — | [Beta](xunlong_orangepi-pc-plus/beta/) (testing) |
-| [Orange Pi Plus](xunlong_orangepi-plus/) | — | [Beta](xunlong_orangepi-plus/beta/) (testing) |
-| [Orange Pi R1](xunlong_orangepi-r1/) | — | [Beta](xunlong_orangepi-r1/beta/) (testing) |
-| [Orange Pi Zero](xunlong_orangepi-zero/) | — | [Beta](xunlong_orangepi-zero/beta/) (testing) |
-| [Orange Pi One Plus](xunlong_orangepi-one-plus/) | — | [Beta](xunlong_orangepi-one-plus/beta/) (testing) |
-| [Orange Pi PC2](xunlong_orangepi-pc2/) | — | [Beta](xunlong_orangepi-pc2/beta/) (testing) |
-| [Orange Pi Zero Plus](xunlong_orangepi-zero-plus/) | — | [Beta](xunlong_orangepi-zero-plus/beta/) (testing) |
-| [Orange Pi Zero2](xunlong_orangepi-zero2/) | — | [Beta](xunlong_orangepi-zero2/beta/) (testing) |
-| [Orange Pi Zero3](xunlong_orangepi-zero3/) | — | [Beta](xunlong_orangepi-zero3/beta/) (testing) |
-| [Orange Pi R1 Plus](xunlong_orangepi-r1-plus/) | — | [Beta](xunlong_orangepi-r1-plus/beta/) (testing) |
-| [Orange Pi R1 Plus LTS](xunlong_orangepi-r1-plus-lts/) | — | [Beta](xunlong_orangepi-r1-plus-lts/beta/) (testing) |
+## Main supported devices
+
+<!-- devices -->
+| Device | OpenWrt target | Stable | Beta |
+| --- | --- | --- | --- |
+| [Ruijie RG-EW1200G Pro v1.1](ruijie_rg-ew1200g-pro-v1.1/) | `ramips/mt7621` | [Download](ruijie_rg-ew1200g-pro-v1.1/stable/rzk-ew1200g-pro-1.2.3.1796095942-stable+4a55aab.bin) · [sha256](ruijie_rg-ew1200g-pro-v1.1/stable/sha256sums) | [Download](ruijie_rg-ew1200g-pro-v1.1/beta/rzk-ew1200g-pro-1.2.3-beta+97b857b.bin) · [sha256](ruijie_rg-ew1200g-pro-v1.1/beta/sha256sums) |
+
+14 more devices are experimental; see [DEVICES.md](DEVICES.md).
+<!-- /devices -->
 
 ## Channels
 
