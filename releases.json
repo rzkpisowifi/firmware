@@ -167,6 +167,18 @@
   "name": "Cell C RTL30VW",
   "target": "ipq40xx/generic"
  },
+ "cisco_vedge1000": {
+  "channels": {
+   "beta": {
+    "sha256": "58eb5202df33fba55b5fd7bf0c8d9015894c40aac142b2a191d571a1597d1a50",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cisco_vedge1000-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.tar",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cisco vEdge 1000",
+  "target": "octeon/generic"
+ },
  "compulab_trimslice": {
   "channels": {
    "beta": {
@@ -538,6 +550,18 @@
   },
   "name": "IIJ SA-W2",
   "target": "mvebu/cortexa9"
+ },
+ "itus_shield-router": {
+  "channels": {
+   "beta": {
+    "sha256": "d9f211011d0b39bbb2f18360bb0cb964afbc02c4795ea272930e48453d7bdab4",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-itus_shield-router-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.tar",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Itus Networks Shield",
+  "target": "octeon/generic"
  },
  "lamobo_lamobo-r1": {
   "channels": {
@@ -1318,6 +1342,66 @@
   },
   "name": "Teltonika RUTX50",
   "target": "ipq40xx/generic"
+ },
+ "ubnt_edgerouter": {
+  "channels": {
+   "beta": {
+    "sha256": "22978c5c512e67edc743c9d87c80be47b8ce0d328ad018132d20a1d2c3dd9118",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ubnt_edgerouter-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.tar",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ubiquiti EdgeRouter Pro (ERPro-8)",
+  "target": "octeon/generic"
+ },
+ "ubnt_edgerouter-4": {
+  "channels": {
+   "beta": {
+    "sha256": "0b82ee181f45f318001c6998e37044ae9b80a210ca30c4699a3162cea550af3f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ubnt_edgerouter-4-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.tar",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ubiquiti EdgeRouter 4",
+  "target": "octeon/generic"
+ },
+ "ubnt_edgerouter-6p": {
+  "channels": {
+   "beta": {
+    "sha256": "e1cf93a1d652e7a76ce978b4d289ea4a71147bcd64d2d0c21449fc5fef3276a7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ubnt_edgerouter-6p-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.tar",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ubiquiti EdgeRouter 6P (ER-6P)",
+  "target": "octeon/generic"
+ },
+ "ubnt_edgerouter-lite": {
+  "channels": {
+   "beta": {
+    "sha256": "7562505852c40d810c33fce0f7b4b477df207ac280352d5b6e1ae229a0e46837",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ubnt_edgerouter-lite-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.tar",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ubiquiti EdgeRouter Lite",
+  "target": "octeon/generic"
+ },
+ "ubnt_unifi-usg": {
+  "channels": {
+   "beta": {
+    "sha256": "9b3bf169785d73b376eb601ebba0035763992cf8c34eb831074e33a3c2159cd0",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ubnt_unifi-usg-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.tar",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ubiquiti UniFi Security Gateway 3P",
+  "target": "octeon/generic"
  },
  "unielec_u7623-02": {
   "channels": {
