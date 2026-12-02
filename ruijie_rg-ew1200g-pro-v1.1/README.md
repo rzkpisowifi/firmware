@@ -11,4 +11,4 @@ These images are for updating a compatible OpenWrt installation, not for first-t
 | Channel | Portal build version | SHA-256 |
 | --- | --- | --- |
 | [Stable](stable/) | `1.2.3.1796095942-stable+4a55aab` | `8c15961a366d4787dcf742525ead91b3c65e4bebef43c584f93386384071d20c` |
-| [Beta](beta/) | `1.2.8-beta+c6ab7d0` | `a589523193063084a01d9bd3d68cb534d8b4916beaff7e64573154facf21c0c3` |
+| [Beta](beta/) | `1.2.10-beta+7f55049` | `41b24d89391b5bc3f971776dcc9c5f31fc2a553d08dfef1fc380a0f6bd36c27d` |
