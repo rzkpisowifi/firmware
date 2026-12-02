@@ -1163,6 +1163,18 @@
   "name": "Marvell MACCHIATObin Single Shot",
   "target": "mvebu/cortexa72"
  },
+ "meraki_mr24": {
+  "channels": {
+   "beta": {
+    "sha256": "d2355a2ef32215bf1e7c5e9a6603fa098f41250cadf0962322725c915ad5925b",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-meraki_mr24-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Meraki MR24",
+  "target": "apm821xx/nand"
+ },
  "meraki_mr26": {
   "channels": {
    "beta": {
@@ -1210,6 +1222,18 @@
   },
   "name": "Meraki MR74",
   "target": "ipq40xx/generic"
+ },
+ "meraki_mx60": {
+  "channels": {
+   "beta": {
+    "sha256": "e069cf681ea1f40ca61f10130f51a96296796834af1b1f7adc13c70def83c714",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-meraki_mx60-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Meraki MX60W",
+  "target": "apm821xx/nand"
  },
  "meraki_mx65": {
   "channels": {
@@ -1438,6 +1462,42 @@
   },
   "name": "NETGEAR WAC510",
   "target": "ipq40xx/generic"
+ },
+ "netgear_wndap620": {
+  "channels": {
+   "beta": {
+    "sha256": "f040bac2988f2dc8cb80a913637bf70dc602b8e5dcac3054347e6d90209e4461",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_wndap620-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR WNDAP620",
+  "target": "apm821xx/nand"
+ },
+ "netgear_wndap660": {
+  "channels": {
+   "beta": {
+    "sha256": "45a835b6175d6287d6d0f56c35888a028534b98a3c11ebd1b6a268f72456a5f9",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_wndap660-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR WNDAP660",
+  "target": "apm821xx/nand"
+ },
+ "netgear_wndr4700": {
+  "channels": {
+   "beta": {
+    "sha256": "a7f83aa343b7309c4e67149d04429a4b3d43f958b25446ceb56e0ab337b73a3b",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_wndr4700-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR WNDR4720",
+  "target": "apm821xx/nand"
  },
  "ocedo_panda": {
   "channels": {
