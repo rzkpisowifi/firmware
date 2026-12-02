@@ -1,4 +1,16 @@
 {
+ "100ask_dongshan-nezha-stu": {
+  "channels": {
+   "beta": {
+    "sha256": "fbb583e68520419e5ae4bce58be4782368b6270412b04891622eb7697268fe42",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-100ask_dongshan-nezha-stu-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Dongshan Nezha STU",
+  "target": "d1/generic"
+ },
  "8dev_habanero-dvk": {
   "channels": {
    "beta": {
@@ -34,6 +46,18 @@
   },
   "name": "ALFA Network AP120C-AC",
   "target": "ipq40xx/generic"
+ },
+ "allwinner_d1-nezha": {
+  "channels": {
+   "beta": {
+    "sha256": "b7d5863553bea8908941844b9c6fa75787f3d3a2f7f5ce44319597fb1f6f770e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-allwinner_d1-nezha-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Allwinner Nezha",
+  "target": "d1/generic"
  },
  "aruba_ap-303": {
   "channels": {
@@ -1367,6 +1391,18 @@
   "name": "Raspberry Pi Foundation Raspberry Pi 4 B",
   "target": "bcm27xx/bcm2711"
  },
+ "sipeed_lichee-rv-dock": {
+  "channels": {
+   "beta": {
+    "sha256": "6f81752797783fe9a8fe5356d25e9f6a6e95b8fc8cfb38a914bc874da7dafde1",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-sipeed_lichee-rv-dock-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Lichee Pi RV Dock",
+  "target": "d1/generic"
+ },
  "skspruce_wia3300-20": {
   "channels": {
    "beta": {
@@ -1558,6 +1594,18 @@
   },
   "name": "Wallys DR40X9",
   "target": "ipq40xx/generic"
+ },
+ "widora_mangopi-mq-pro": {
+  "channels": {
+   "beta": {
+    "sha256": "627adf4ae90e1e9dc79cff0a8415e14a8b3ffc53308685b2431705bea9646301",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-widora_mangopi-mq-pro-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "MangoPi MQ Pro",
+  "target": "d1/generic"
  },
  "x86-64": {
   "channels": {
