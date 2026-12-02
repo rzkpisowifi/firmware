@@ -1,4 +1,40 @@
 {
+ "meraki_mr26": {
+  "channels": {
+   "beta": {
+    "sha256": "c93b2d336aa22c92beee66be12f0444689f219d0483762f66e56dda03777e8a7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-meraki_mr26-1.2.8-beta+c6ab7d0-squashfs.sysupgrade.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Meraki MR26",
+  "target": "bcm53xx/generic"
+ },
+ "meraki_mr32": {
+  "channels": {
+   "beta": {
+    "sha256": "fc2cf81d0207751dfe2db916f280c650679d92221fafeaa3cdfef5d166c37c96",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-meraki_mr32-1.2.8-beta+c6ab7d0-squashfs.sysupgrade.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Meraki MR32",
+  "target": "bcm53xx/generic"
+ },
+ "meraki_mx65": {
+  "channels": {
+   "beta": {
+    "sha256": "039fdf5ce905b3b4198ddbf60ebc613d198e27217d98556ccd508fcc313512a8",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-meraki_mx65-1.2.8-beta+c6ab7d0-squashfs.sysupgrade.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Meraki MX65",
+  "target": "bcm53xx/generic"
+ },
  "x86-64": {
   "channels": {
    "beta": {
