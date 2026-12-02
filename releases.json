@@ -1367,6 +1367,18 @@
   "name": "x86_64 PC / mini PC (64-bit)",
   "target": "x86/64"
  },
+ "x86-generic": {
+  "channels": {
+   "beta": {
+    "sha256": "2a3cde413c4f71f55220bb65db45c6b2cdd559b0c1045af331108c8fb12bdb9d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-x86-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "x86 PC (32-bit)",
+  "target": "x86/generic"
+ },
  "xunlong_orangepi-2": {
   "channels": {
    "beta": {
