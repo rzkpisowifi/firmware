@@ -9,7 +9,7 @@ Choose the image for the exact device model and hardware revision. Each channel 
 | --- | --- | --- | --- |
 | [Ruijie RG-EW1200G Pro v1.1](ruijie_rg-ew1200g-pro-v1.1/) | `ramips/mt7621` | [Download](ruijie_rg-ew1200g-pro-v1.1/stable/rzk-ew1200g-pro-1.2.3.1796095942-stable+4a55aab.bin) · [sha256](ruijie_rg-ew1200g-pro-v1.1/stable/sha256sums) | [Download](ruijie_rg-ew1200g-pro-v1.1/beta/rzk-ew1200g-pro-1.2.8-beta+c6ab7d0.bin) · [sha256](ruijie_rg-ew1200g-pro-v1.1/beta/sha256sums) |
 
-204 more devices are experimental; see [DEVICES.md](DEVICES.md).
+354 more devices are experimental; see [DEVICES.md](DEVICES.md).
 <!-- /devices -->
 
 ## Channels

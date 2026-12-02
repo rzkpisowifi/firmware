@@ -35,6 +35,66 @@
   "name": "8devices Jalapeno",
   "target": "ipq40xx/generic"
  },
+ "abt_asr3000": {
+  "channels": {
+   "beta": {
+    "sha256": "6fcee322ce95f871896bbf728653eee4eba6092744c57e20c9e4e843b1c1c8fa",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-abt_asr3000-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ABT ASR3000",
+  "target": "mediatek/filogic"
+ },
+ "acelink_ew-7886cax": {
+  "channels": {
+   "beta": {
+    "sha256": "e9eb35a55d27eb4c815e7ca0e33661b1a3e5e75869e6b37399f234ae4cd15810",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-acelink_ew-7886cax-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Acelink EW-7886CAX",
+  "target": "mediatek/filogic"
+ },
+ "acer_predator-w6": {
+  "channels": {
+   "beta": {
+    "sha256": "70004bf6684c8fe1c74d2c9f946612bff0fe6d7b07926ba0f280ca381df4fd9d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-acer_predator-w6-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Acer Predator Connect W6",
+  "target": "mediatek/filogic"
+ },
+ "acer_predator-w6d": {
+  "channels": {
+   "beta": {
+    "sha256": "7ec9e5d0222041347a7db595a4842de3a78950e49cebb2da5a923ebc2eed0445",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-acer_predator-w6d-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Acer Predator Connect W6d",
+  "target": "mediatek/filogic"
+ },
+ "acer_vero-w6m": {
+  "channels": {
+   "beta": {
+    "sha256": "c22f10cf03cad68bb8a3cb734e0f941918f21ae82216db3732ae0ff4bb463510",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-acer_vero-w6m-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Acer Connect Vero W6m",
+  "target": "mediatek/filogic"
+ },
  "actiontec_t1200h": {
   "channels": {
    "beta": {
@@ -106,6 +166,30 @@
   },
   "name": "Arcadyan / Astoria AR7516",
   "target": "bmips/bcm6328"
+ },
+ "arcadyan_aw1000": {
+  "channels": {
+   "beta": {
+    "sha256": "f79264b27f1761ab3c2c16e15e36c2438e94169fa381c6c7c44a799f89cd76cb",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-arcadyan_aw1000-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Arcadyan / Astoria AW1000",
+  "target": "qualcommax/ipq807x"
+ },
+ "arcadyan_mozart": {
+  "channels": {
+   "beta": {
+    "sha256": "8b79530d12a156af795e9fb64b2baf92624c75b061058967b3a1cf682d35d5d6",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-arcadyan_mozart-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Arcadyan / Astoria Mozart",
+  "target": "mediatek/filogic"
  },
  "aruba_ap-303": {
   "channels": {
@@ -179,6 +263,78 @@
   "name": "ASUS RT-AC58U",
   "target": "ipq40xx/generic"
  },
+ "asus_rt-ax52": {
+  "channels": {
+   "beta": {
+    "sha256": "48d477df053b1201f6da5d5e3359a3a0bd6666d0e45863807ec98758d947fc03",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-asus_rt-ax52-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ASUS RT-AX52",
+  "target": "mediatek/filogic"
+ },
+ "asus_rt-ax59u": {
+  "channels": {
+   "beta": {
+    "sha256": "00d449989f75b297f5d73666d3c9dbab56b789a06d389f64d09c9115a42bab7a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-asus_rt-ax59u-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ASUS RT-AX59U",
+  "target": "mediatek/filogic"
+ },
+ "asus_rt-ax89x": {
+  "channels": {
+   "beta": {
+    "sha256": "d8879d3ef804603b082f0aa36624b058af1be727b3ea408e6e7e3fb4239a6c1c",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-asus_rt-ax89x-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ASUS RT-AX89X B2",
+  "target": "qualcommax/ipq807x"
+ },
+ "asus_tuf-ax4200": {
+  "channels": {
+   "beta": {
+    "sha256": "a6298b71f4b2aba48a222953718ed12a50e35c20a7a68d11d2b0290635b3797a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-asus_tuf-ax4200-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ASUS TUF-AX4200",
+  "target": "mediatek/filogic"
+ },
+ "asus_tuf-ax4200q": {
+  "channels": {
+   "beta": {
+    "sha256": "aa0f2aa7c9902ec84624d054b83275e08a1f89183b757c5bd552387113cc2ed5",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-asus_tuf-ax4200q-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ASUS TUF-AX4200Q",
+  "target": "mediatek/filogic"
+ },
+ "asus_tuf-ax6000": {
+  "channels": {
+   "beta": {
+    "sha256": "f91db947c4777659baf4db8691cb1cb357513f3b326085601339ddc9a0a35e36",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-asus_tuf-ax6000-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ASUS TUF-AX6000 A1",
+  "target": "mediatek/filogic"
+ },
  "avm_fritzbox-4040": {
   "channels": {
    "beta": {
@@ -215,6 +371,90 @@
   "name": "Sinovoip Banana Pi BPi-R2 1.2",
   "target": "mediatek/mt7623"
  },
+ "bananapi_bpi-r3": {
+  "channels": {
+   "beta": {
+    "sha256": "c0ee6f1ed76b0d82625f24c96cba3d59e9759572fce7c5e4d84dc81a0218dcfb",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-bananapi_bpi-r3-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Sinovoip Banana Pi BPi-R3 V1.0 / V1.1",
+  "target": "mediatek/filogic"
+ },
+ "bananapi_bpi-r3-mini": {
+  "channels": {
+   "beta": {
+    "sha256": "263f340071c3e956d8e7cf30c2ae8714a1a932174f90ab8855795b5460ca3915",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-bananapi_bpi-r3-mini-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Sinovoip Banana Pi BPi-R3 Mini",
+  "target": "mediatek/filogic"
+ },
+ "bananapi_bpi-r4": {
+  "channels": {
+   "beta": {
+    "sha256": "d2a3bb3fda8925c67243cedf5e9df583caacc6cc4003c6db756f5d8d4b942f7c",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-bananapi_bpi-r4-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Sinovoip Banana Pi BPI-R4",
+  "target": "mediatek/filogic"
+ },
+ "bananapi_bpi-r4-poe": {
+  "channels": {
+   "beta": {
+    "sha256": "9432ddfb76113d0ff8c37d71d609b9a95c2909785c66e490bdd5fc305dd86917",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-bananapi_bpi-r4-poe-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Sinovoip Banana Pi BPI-R4 2.5GbE",
+  "target": "mediatek/filogic"
+ },
+ "bananapi_bpi-r64": {
+  "channels": {
+   "beta": {
+    "sha256": "a0961fd517f8662f08fd6c2d2079d15ed68512e50fd51153ef963d7a76a44605",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-bananapi_bpi-r64-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Sinovoip Banana Pi BPi-R64 v1.0 / v1.1 / v1.2",
+  "target": "mediatek/mt7622"
+ },
+ "buffalo_wsr-2533dhp2": {
+  "channels": {
+   "beta": {
+    "sha256": "648c8b14048a6efd8d5b180d1990d26f2abdf49d8773115df02d45f072067652",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-buffalo_wsr-2533dhp2-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Buffalo WSR-2533DHP2",
+  "target": "mediatek/mt7622"
+ },
+ "buffalo_wsr-3200ax4s": {
+  "channels": {
+   "beta": {
+    "sha256": "d8203d8aea8dfce606395a274640fcadce18fa135e28ffdb8a442a2ff78fcee0",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-buffalo_wsr-3200ax4s-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Buffalo WSR-3200AX4S",
+  "target": "mediatek/mt7622"
+ },
  "buffalo_wtr-m2133hp": {
   "channels": {
    "beta": {
@@ -227,6 +467,18 @@
   "name": "Buffalo WTR-M2133HP",
   "target": "ipq40xx/generic"
  },
+ "buffalo_wxr-5950ax12": {
+  "channels": {
+   "beta": {
+    "sha256": "3fb7cf9f7b180616e2b5a971fffc03c80b5b9e5f7af63293105a41e48d06569d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-buffalo_wxr-5950ax12-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Buffalo WXR-5950AX12 v1",
+  "target": "qualcommax/ipq807x"
+ },
  "cellc_rtl30vw": {
   "channels": {
    "beta": {
@@ -238,6 +490,18 @@
   },
   "name": "Cell C RTL30VW",
   "target": "ipq40xx/generic"
+ },
+ "cetron_ct3003": {
+  "channels": {
+   "beta": {
+    "sha256": "97f07ff9bf106f570341edaac9de128b7d1a803754ab94464fdd37d9efac1d40",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cetron_ct3003-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cetron CT3003",
+  "target": "mediatek/filogic"
  },
  "checkpoint_l-50": {
   "channels": {
@@ -275,6 +539,42 @@
   "name": "Cisco vEdge 1000",
   "target": "octeon/generic"
  },
+ "cmcc_rm2-6": {
+  "channels": {
+   "beta": {
+    "sha256": "46427b0b6e243a0c6ffc2474d5e80d9a4b6d7c38f12425fac10cb41c02bb9910",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cmcc_rm2-6-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "CMCC RM2-6",
+  "target": "qualcommax/ipq807x"
+ },
+ "comfast_cf-e393ax": {
+  "channels": {
+   "beta": {
+    "sha256": "791601d16bb73ba9d4495b6769de21a64fb23fb37293ef7165aa6f8e9566d422",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-comfast_cf-e393ax-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "COMFAST CF-E393AX",
+  "target": "mediatek/filogic"
+ },
+ "compex_wpq873": {
+  "channels": {
+   "beta": {
+    "sha256": "40d49990d83da5304a1d5ef6311ec50e22d9c8c2439e111d846a64a8d44426ce",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-compex_wpq873-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Compex WPQ873",
+  "target": "qualcommax/ipq807x"
+ },
  "compulab_trimslice": {
   "channels": {
    "beta": {
@@ -310,6 +610,18 @@
   },
   "name": "Comtrend WAP-5813n",
   "target": "bmips/bcm6368"
+ },
+ "confiabits_mt7981": {
+  "channels": {
+   "beta": {
+    "sha256": "e458a80f7734062ee28b9ac9055b1589084aab78a2f1ed8f7676d463a96d23d7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-confiabits_mt7981-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Confiabits MT7981",
+  "target": "mediatek/filogic"
  },
  "cubietech_a10-cubieboard": {
   "channels": {
@@ -347,6 +659,138 @@
   "name": "Cubitech CubieBoard3 (Cubietruck)",
   "target": "sunxi/cortexa7"
  },
+ "cudy_ap3000-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "d9386832461b32ca94cf67e9aad1fb0ffc772c081920fb181e4fdafffdc30ce5",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_ap3000-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy AP3000 v1",
+  "target": "mediatek/filogic"
+ },
+ "cudy_ap3000outdoor-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "4e6fcc43b050198ffce231eca6be9ece40d0a9ac09ce76f5f40d6ba12b345e6f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_ap3000outdoor-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy AP3000 Outdoor v1.0",
+  "target": "mediatek/filogic"
+ },
+ "cudy_m3000-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "d756ad910a7551aed48c3d4e08ee54782137c6e5538316bbcba17c21ad56fdd4",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_m3000-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy M3000 v1 / v2 (old variant)",
+  "target": "mediatek/filogic"
+ },
+ "cudy_re3000-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "166b9c760e784f1e343629cf049e401d0c29189d49044516899e269f7a3b9966",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_re3000-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy RE3000 v1",
+  "target": "mediatek/filogic"
+ },
+ "cudy_tr3000-256mb-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "2a2af2f4ebcd3f2f99e43d5a35631b26fd929bc591ea354dd0140fca728ae1d0",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_tr3000-256mb-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy TR3000 v1 (256MB)",
+  "target": "mediatek/filogic"
+ },
+ "cudy_tr3000-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "f3602b58788ca105ab8f7a31a037e8da69f827aca7f8571ac032cc9fb257e1fb",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_tr3000-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy TR3000 v1",
+  "target": "mediatek/filogic"
+ },
+ "cudy_wr3000-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "88fe941e7a1fbe359c8dc1c97d28db93e3423588065ac2b6166de4ec96a88514",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_wr3000-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy WR3000 v1",
+  "target": "mediatek/filogic"
+ },
+ "cudy_wr3000e-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "6c34c54f13ed3167d764850afc7d585e7d7c69a62acbe2607925388d5ab48390",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_wr3000e-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy WR3000E v1",
+  "target": "mediatek/filogic"
+ },
+ "cudy_wr3000h-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "0ae0de24b2b2115c9598d9e536ba851757bea29b2e625cb23e1f35e0dd1d8b6f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_wr3000h-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy WR3000H v1",
+  "target": "mediatek/filogic"
+ },
+ "cudy_wr3000p-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "6a97972878eda5b4c1bd53bc977a42b352def46516b955983bb07b05397f954f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_wr3000p-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy WR3000P v1",
+  "target": "mediatek/filogic"
+ },
+ "cudy_wr3000s-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "d1877a2cf618b7caefb6e89dcaba688ff7da30cabef3d07fd2b602af3bf296e9",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cudy_wr3000s-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cudy WR3000S v1",
+  "target": "mediatek/filogic"
+ },
  "cznic_turris-omnia": {
   "channels": {
    "beta": {
@@ -358,6 +802,30 @@
   },
   "name": "Turris CZ.NIC Omnia CZ11NIC13 / CZ11NIC20 / CZ11NIC23",
   "target": "mvebu/cortexa9"
+ },
+ "dlink_aquila-pro-ai-m30-a1": {
+  "channels": {
+   "beta": {
+    "sha256": "e809cf6f85035fb582cb882194e8ec33e36f7b5659375df06fd21870e5ef305d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-dlink_aquila-pro-ai-m30-a1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "D-Link AQUILA PRO AI M30 A1",
+  "target": "mediatek/filogic"
+ },
+ "dlink_aquila-pro-ai-m60-a1": {
+  "channels": {
+   "beta": {
+    "sha256": "b81fecdb3463f5de2fe0ae727fe348babcc47fa3d323f03c815962ef0836aaab",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-dlink_aquila-pro-ai-m60-a1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "D-Link AQUILA PRO AI M60 A1",
+  "target": "mediatek/filogic"
  },
  "dlink_dap-2610": {
   "channels": {
@@ -383,6 +851,66 @@
   "name": "D-Link DIR-685",
   "target": "gemini/generic"
  },
+ "dlink_eagle-pro-ai-m32-a1": {
+  "channels": {
+   "beta": {
+    "sha256": "8c98a6b302bd0a4246cfba7921ef3d51a930632e12a5c3abc858ff157628fbba",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-dlink_eagle-pro-ai-m32-a1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "D-Link EAGLE PRO AI M32 A1",
+  "target": "mediatek/mt7622"
+ },
+ "dlink_eagle-pro-ai-r32-a1": {
+  "channels": {
+   "beta": {
+    "sha256": "89e9624049cd143e0d0978e2ba30cb5620b2eed3e108da1f5942d08d67ad7b76",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-dlink_eagle-pro-ai-r32-a1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "D-Link EAGLE PRO AI R32 A1",
+  "target": "mediatek/mt7622"
+ },
+ "dynalink_dl-wrx36": {
+  "channels": {
+   "beta": {
+    "sha256": "394181a7638aed8d201b39764d952ff38f792ec37e16b5ccde72a4980f1bc346",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-dynalink_dl-wrx36-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Dynalink DL-WRX36",
+  "target": "qualcommax/ipq807x"
+ },
+ "edgecore_eap102": {
+  "channels": {
+   "beta": {
+    "sha256": "a1151f735aad31f983cdb59bdf7fc55b7a0763610827277be91102cbf4707cce",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-edgecore_eap102-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Edge-corE EAP102 1",
+  "target": "qualcommax/ipq807x"
+ },
+ "edgecore_eap111": {
+  "channels": {
+   "beta": {
+    "sha256": "42cd1c545ae23d72fd2ab5611c9b7753f7179afac3cd217a570ceb1cf3e6754b",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-edgecore_eap111-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Edge-corE EAP111",
+  "target": "mediatek/filogic"
+ },
  "edgecore_ecw5211": {
   "channels": {
    "beta": {
@@ -394,6 +922,42 @@
   },
   "name": "Edge-corE ECW5211",
   "target": "ipq40xx/generic"
+ },
+ "edimax_cax1800": {
+  "channels": {
+   "beta": {
+    "sha256": "729c818882a08764229a3fa36ccc724aff5a8659dd848e60d8bb416fc9abb46e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-edimax_cax1800-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Edimax CAX1800 1",
+  "target": "qualcommax/ipq807x"
+ },
+ "elecom_wrc-2533gent": {
+  "channels": {
+   "beta": {
+    "sha256": "03f6913c380aae25428070dedb5818c4cad7c163682ee4117fad7a38619c62c2",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-elecom_wrc-2533gent-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ELECOM WRC-2533GENT",
+  "target": "mediatek/mt7622"
+ },
+ "elecom_wrc-x3200gst3": {
+  "channels": {
+   "beta": {
+    "sha256": "d39405c030cd084037fa2eb601382b2a8b9644b69db4aa9c417dbc47994f9a47",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-elecom_wrc-x3200gst3-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ELECOM WRC-X3200GST3",
+  "target": "mediatek/mt7622"
  },
  "endian_4i-edge-200": {
   "channels": {
@@ -611,6 +1175,30 @@
   "name": "FriendlyARM NanoPi NEO Air",
   "target": "sunxi/cortexa7"
  },
+ "friendlyarm_nanopi-neo-plus2": {
+  "channels": {
+   "beta": {
+    "sha256": "ebf06ae4ab744d764e8915db17955c6e3112f628af7737ffedf4f3c954389e37",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-neo-plus2-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi NEO Plus2",
+  "target": "sunxi/cortexa53"
+ },
+ "friendlyarm_nanopi-neo2": {
+  "channels": {
+   "beta": {
+    "sha256": "d328ac9122c1a37be734a3169cafcd69d1b67434a37b0bcdf1c399d807fad6e9",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-neo2-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi NEO Core2",
+  "target": "sunxi/cortexa53"
+ },
  "friendlyarm_nanopi-r1": {
   "channels": {
    "beta": {
@@ -622,6 +1210,18 @@
   },
   "name": "FriendlyARM NanoPi R1",
   "target": "sunxi/cortexa7"
+ },
+ "friendlyarm_nanopi-r1s-h5": {
+  "channels": {
+   "beta": {
+    "sha256": "da0f18b71e91bce1983c600571dc8c4a9327e28db9d94177cb788b4f2643023e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-r1s-h5-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi R1S H5",
+  "target": "sunxi/cortexa53"
  },
  "friendlyarm_zeropi": {
   "channels": {
@@ -658,6 +1258,18 @@
   },
   "name": "NXP TWR-LS1021A",
   "target": "layerscape/armv7"
+ },
+ "gatonetworks_gdsp": {
+  "channels": {
+   "beta": {
+    "sha256": "2fc1802145500fccf599f1bf0c105ac4b82f0e77705415c6b1a50e020f777edf",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-gatonetworks_gdsp-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "GatoNetworks GDSP",
+  "target": "mediatek/filogic"
  },
  "glinet_gl-a1300": {
   "channels": {
@@ -707,6 +1319,78 @@
   "name": "GL.iNet GL-B2200 (Velica)",
   "target": "ipq40xx/generic"
  },
+ "glinet_gl-mt2500": {
+  "channels": {
+   "beta": {
+    "sha256": "fa34a2714c3119fab42230b1bf2cbda1a018195e70e9576723e9b051d2de0f50",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-glinet_gl-mt2500-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "GL.iNet GL-MT2500/GL-MT2500A (Brume 2)",
+  "target": "mediatek/filogic"
+ },
+ "glinet_gl-mt3000": {
+  "channels": {
+   "beta": {
+    "sha256": "8210ff849e8fff8b7a4f149af1210247d1c42e060bc78f25210de4560bf18239",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-glinet_gl-mt3000-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "GL.iNet GL-MT3000 (Beryl AX)",
+  "target": "mediatek/filogic"
+ },
+ "glinet_gl-mt6000": {
+  "channels": {
+   "beta": {
+    "sha256": "7823bf9cfe0e83ac6789bd1920232253d02f5373f9567c99ecc1d505e1c34e26",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-glinet_gl-mt6000-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "GL.iNet GL-MT6000 (Flint 2)",
+  "target": "mediatek/filogic"
+ },
+ "glinet_gl-mv1000": {
+  "channels": {
+   "beta": {
+    "sha256": "6c7ed2d558fab4cb35a87a49ceb4ce6ee3186753a96b8fef9e84e49b68d56bd7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-glinet_gl-mv1000-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "GL.iNet GL-MV1000W (Brume-W)",
+  "target": "mvebu/cortexa53"
+ },
+ "glinet_gl-x3000": {
+  "channels": {
+   "beta": {
+    "sha256": "c0bb2516bea231929cab64b312d61e1f9e89ecdbc05bbd090610d5ea28dac2b7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-glinet_gl-x3000-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "GL.iNet GL-X3000 (Spitz AX) NR",
+  "target": "mediatek/filogic"
+ },
+ "globalscale_espressobin-ultra": {
+  "channels": {
+   "beta": {
+    "sha256": "736b8eb7cdb3660f347b807da768cbfc0e6cdfe0a2168d2173778a694a496458",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-globalscale_espressobin-ultra-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Globalscale ESPRESSObin Ultra",
+  "target": "mvebu/cortexa53"
+ },
  "globalscale_mirabox": {
   "channels": {
    "beta": {
@@ -743,6 +1427,18 @@
   "name": "Google Wifi NLS-1304-25",
   "target": "ipq40xx/chromium"
  },
+ "h3c_magic-nx30-pro": {
+  "channels": {
+   "beta": {
+    "sha256": "a236a8c21ca1e495c4639633d1c1bbd46fa0b1dbb96e0922dc1b21d6168ad69a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-h3c_magic-nx30-pro-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "H3C Magic NX30 Pro",
+  "target": "mediatek/filogic"
+ },
  "haoyu_a10-marsboard": {
   "channels": {
    "beta": {
@@ -766,6 +1462,30 @@
   },
   "name": "HPE 560 J9845A / J9846A / J9847A / J9848A",
   "target": "mpc85xx/p1020"
+ },
+ "huasifei_wh3000": {
+  "channels": {
+   "beta": {
+    "sha256": "5572c44ea8ac5bdeea222b9030860eb9d36204a36f580e5e8a56ada85510d2a5",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-huasifei_wh3000-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Huasifei WH3000",
+  "target": "mediatek/filogic"
+ },
+ "huasifei_wh3000-pro": {
+  "channels": {
+   "beta": {
+    "sha256": "d25e7a5a7bcba9e8b80e59e3b98637295faeb939b5fdd25116e44fc8e9e08101",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-huasifei_wh3000-pro-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Huasifei WH3000 Pro",
+  "target": "mediatek/filogic"
  },
  "iei_puzzle-m901": {
   "channels": {
@@ -827,6 +1547,42 @@
   "name": "ipTIME A6004MX",
   "target": "mediatek/mt7629"
  },
+ "iptime_ax3000q": {
+  "channels": {
+   "beta": {
+    "sha256": "0d17d2872c29cab1d7c53fa3f4cae6097902b73e24270554cc50753ceda217a3",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-iptime_ax3000q-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ipTIME AX3000Q",
+  "target": "mediatek/filogic"
+ },
+ "iptime_ax3000sm": {
+  "channels": {
+   "beta": {
+    "sha256": "e8e838b2b167f9f5ccae7830ede12c8bf271fb6fb803b251f4c6f7d7a70a7f2c",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-iptime_ax3000sm-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ipTIME AX3000SM",
+  "target": "mediatek/filogic"
+ },
+ "iptime_ax7800m-6e": {
+  "channels": {
+   "beta": {
+    "sha256": "dd0a1d0648e0bbfa704209cbbf3d29b87880b63a626eddc5191af3315549fb4b",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-iptime_ax7800m-6e-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ipTIME AX7800M-6E",
+  "target": "mediatek/filogic"
+ },
  "itus_shield-router": {
   "channels": {
    "beta": {
@@ -838,6 +1594,54 @@
   },
   "name": "Itus Networks Shield",
   "target": "octeon/generic"
+ },
+ "jcg_q30-pro": {
+  "channels": {
+   "beta": {
+    "sha256": "1fdef7109efea87b2bb645d74ad90c8d27de2adbbd38266e18935c557b5fd5e9",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-jcg_q30-pro-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "JCG Q30 PRO v1.0.0",
+  "target": "mediatek/filogic"
+ },
+ "jdcloud_re-cp-03": {
+  "channels": {
+   "beta": {
+    "sha256": "369ffa2fc97e699eba98f836979ac9ac8eade846e854ac01b9c4e48007f67e84",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-jdcloud_re-cp-03-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "JDCloud RE-CP-03",
+  "target": "mediatek/filogic"
+ },
+ "keenetic_kn-3811": {
+  "channels": {
+   "beta": {
+    "sha256": "1f0ec6d32da1d7f04a7155096e885c22080a8130d85b331b2fb6c005ee36374b",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-keenetic_kn-3811-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Keenetic KN-3811 (Hopper)",
+  "target": "mediatek/filogic"
+ },
+ "konka_komi-a31": {
+  "channels": {
+   "beta": {
+    "sha256": "4098ba9cd3914d287952fa3de062481f1eea43a0c9465d58ff06109905b88901",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-konka_komi-a31-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Konka KOMI A31",
+  "target": "mediatek/filogic"
  },
  "lamobo_lamobo-r1": {
   "channels": {
@@ -874,6 +1678,18 @@
   },
   "name": "Lemaker Banana Pro",
   "target": "sunxi/cortexa7"
+ },
+ "libretech_all-h3-cc-h5": {
+  "channels": {
+   "beta": {
+    "sha256": "d2541abb2c2b051fece628851a08f8e040feae9c9d2fb600bccbbb3075e19085",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-libretech_all-h3-cc-h5-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Libre Computer ALL-H3-CC H5",
+  "target": "sunxi/cortexa53"
  },
  "linksprite_a10-pcduino": {
   "channels": {
@@ -923,6 +1739,18 @@
   "name": "Linksys E4200 v2",
   "target": "kirkwood/generic"
  },
+ "linksys_e8450-ubi": {
+  "channels": {
+   "beta": {
+    "sha256": "7fac55647c1696c339611467df4e8de3441bfcc5beb4d487c32616e85d96a644",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_e8450-ubi-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys E8450",
+  "target": "mediatek/mt7622"
+ },
  "linksys_ea4500": {
   "channels": {
    "beta": {
@@ -971,6 +1799,18 @@
   "name": "Linksys EA8250 v1",
   "target": "ipq40xx/generic"
  },
+ "linksys_homewrk": {
+  "channels": {
+   "beta": {
+    "sha256": "8ca2cdc664b886eff3d63ceb60281ffdee7cf0411f2dd8a7d8a826a05ace53cc",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_homewrk-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys HomeWRK",
+  "target": "qualcommax/ipq807x"
+ },
  "linksys_mr8300": {
   "channels": {
    "beta": {
@@ -982,6 +1822,66 @@
   },
   "name": "Linksys MR8300 v1 / v1.1",
   "target": "ipq40xx/generic"
+ },
+ "linksys_mx4200v1": {
+  "channels": {
+   "beta": {
+    "sha256": "dcc8166f0019788da4fd94d3d025734991b41b00e449d3a76b253416a31f1386",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_mx4200v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys MX4000 v1",
+  "target": "qualcommax/ipq807x"
+ },
+ "linksys_mx4200v2": {
+  "channels": {
+   "beta": {
+    "sha256": "bf0129ac5c5144d202f15aa358868a44619f303e4c8445e4ac0c26606224f4e7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_mx4200v2-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys MX4200 v2",
+  "target": "qualcommax/ipq807x"
+ },
+ "linksys_mx4300": {
+  "channels": {
+   "beta": {
+    "sha256": "ebbf20ea924e2241b35fc4390b0cd90b74e76a2520b47721cf199f26b57c0cf9",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_mx4300-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys MX4300 LN1301",
+  "target": "qualcommax/ipq807x"
+ },
+ "linksys_mx5300": {
+  "channels": {
+   "beta": {
+    "sha256": "ce0491a29ac9eb0fb733167080cd9a88b3cec2ebc0adc0776a8c10cc771e5b59",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_mx5300-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys MX5300",
+  "target": "qualcommax/ipq807x"
+ },
+ "linksys_mx8500": {
+  "channels": {
+   "beta": {
+    "sha256": "43931bac67df83405b46c7f388340ff146aa098b03992d803b7d056e7f7e03fc",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_mx8500-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys MX8500 v1.0",
+  "target": "qualcommax/ipq807x"
  },
  "linksys_whw01": {
   "channels": {
@@ -1139,6 +2039,18 @@
   "name": "Marvell Armada A385 DB AP",
   "target": "mvebu/cortexa9"
  },
+ "marvell_armada-3720-db": {
+  "channels": {
+   "beta": {
+    "sha256": "5037f4d84bb64371b83f68fd57ef4b53149867518e4b17d7c915c39746ea9b24",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-marvell_armada-3720-db-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Marvell DB-88F3720-DDR3",
+  "target": "mvebu/cortexa53"
+ },
  "marvell_armada7040-db": {
   "channels": {
    "beta": {
@@ -1271,6 +2183,30 @@
   "name": "Meraki MX65",
   "target": "bcm53xx/generic"
  },
+ "mercusys_mr80x-v3": {
+  "channels": {
+   "beta": {
+    "sha256": "4e56d26154d221ea53e71e0f79cc977d3a416efa53ecaa4f9f05ba5a5a4df65e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-mercusys_mr80x-v3-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "MERCUSYS MR80X v3",
+  "target": "mediatek/filogic"
+ },
+ "mercusys_mr90x-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "5b6f37843739a6c3009149713dba6ae79d2bee8bee858353bf4be8107ac59f98",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-mercusys_mr90x-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "MERCUSYS MR90X v1",
+  "target": "mediatek/filogic"
+ },
  "mikrotik_cap-ac": {
   "channels": {
    "beta": {
@@ -1391,6 +2327,18 @@
   "name": "MobiPromo CM520-79F",
   "target": "ipq40xx/generic"
  },
+ "netcore_n60": {
+  "channels": {
+   "beta": {
+    "sha256": "36da544a2b9b785dd68beadd53ee19954e4b1915fab02954b2ab66d3a3ca3fcd",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netcore_n60-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Netcore N60",
+  "target": "mediatek/filogic"
+ },
  "netgear_ex6250-v2": {
   "channels": {
    "beta": {
@@ -1414,6 +2362,18 @@
   },
   "name": "NETGEAR Orbi 4G LTE (LBR20)",
   "target": "ipq40xx/generic"
+ },
+ "netgear_rax120v2": {
+  "channels": {
+   "beta": {
+    "sha256": "fbe2388b5cede35c7b73a748491e9fb6bbb3e659ed4a172e067c51e1255394ee",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_rax120v2-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR RAX120 v2",
+  "target": "qualcommax/ipq807x"
  },
  "netgear_rbr40": {
   "channels": {
@@ -1487,6 +2447,30 @@
   "name": "NETGEAR SRS60",
   "target": "ipq40xx/generic"
  },
+ "netgear_sxr80": {
+  "channels": {
+   "beta": {
+    "sha256": "65ab7aa42bb252a6e9134105d536bc3f77e711027d0aef6219b02e70b4b30e7f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_sxr80-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR SXR80",
+  "target": "qualcommax/ipq807x"
+ },
+ "netgear_sxs80": {
+  "channels": {
+   "beta": {
+    "sha256": "6aeb0bd82ca9d52051133273ae7d039d6a0653e9c091e6bc0ee7ed1ca29b807a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_sxs80-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR SXS80",
+  "target": "qualcommax/ipq807x"
+ },
  "netgear_wac510": {
   "channels": {
    "beta": {
@@ -1498,6 +2482,66 @@
   },
   "name": "NETGEAR WAC510",
   "target": "ipq40xx/generic"
+ },
+ "netgear_wax206": {
+  "channels": {
+   "beta": {
+    "sha256": "2aab49f643f98c804e564b7ed9553ca85d7b98e6d92909b6dc219f621fe3aa15",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_wax206-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR WAX206",
+  "target": "mediatek/mt7622"
+ },
+ "netgear_wax218": {
+  "channels": {
+   "beta": {
+    "sha256": "34346fe70c1a49d4c6780a284176c2a11497625da945a8b63bb2788cb9390ca9",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_wax218-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR WAX218 v1",
+  "target": "qualcommax/ipq807x"
+ },
+ "netgear_wax220": {
+  "channels": {
+   "beta": {
+    "sha256": "205ee897c9a52b834c4b75d624f639977fb83a1ed864c74b38e0d7339505da3c",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_wax220-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR WAX220",
+  "target": "mediatek/filogic"
+ },
+ "netgear_wax620": {
+  "channels": {
+   "beta": {
+    "sha256": "369636382a4dff1229651316f142326872c036d11e462dcdc76e260004a0f284",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_wax620-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR WAX620",
+  "target": "qualcommax/ipq807x"
+ },
+ "netgear_wax630": {
+  "channels": {
+   "beta": {
+    "sha256": "863a4104c755024c35c18da93dab3d709764b45d700248b4d0ac23d743a2bd8a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_wax630-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR WAX630",
+  "target": "qualcommax/ipq807x"
  },
  "netgear_wndap620": {
   "channels": {
@@ -1534,6 +2578,30 @@
   },
   "name": "NETGEAR WNDR4720",
   "target": "apm821xx/nand"
+ },
+ "netis_nx31": {
+  "channels": {
+   "beta": {
+    "sha256": "7f54241f63ba9dbf48f8b7154dcdb5f3d9e583cd9f7d878238da9eab709793c5",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netis_nx31-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "netis NX31",
+  "target": "mediatek/filogic"
+ },
+ "nokia_ea0326gmp": {
+  "channels": {
+   "beta": {
+    "sha256": "dd2a40f08a480b00ccbe1a792947c569ee6b61c955e32fbb50633aa4e02cd250",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-nokia_ea0326gmp-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Nokia EA0326GMP",
+  "target": "mediatek/filogic"
  },
  "ocedo_panda": {
   "channels": {
@@ -1631,6 +2699,54 @@
   "name": "Olimex A20-OLinuXino-MICRO",
   "target": "sunxi/cortexa7"
  },
+ "olimex_a64-olinuxino": {
+  "channels": {
+   "beta": {
+    "sha256": "a5583050e3508b66b7629cfde555d7dea7a03e5d654a06e3879a9a5091b5387a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-olimex_a64-olinuxino-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Olimex A64-OLinuXino",
+  "target": "sunxi/cortexa53"
+ },
+ "olimex_a64-olinuxino-emmc": {
+  "channels": {
+   "beta": {
+    "sha256": "b6a6255c249b63a4d5bbb5acf5822ba46e65fe072369a85fac3ca275ba829a61",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-olimex_a64-olinuxino-emmc-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Olimex A64-Olinuxino eMMC",
+  "target": "sunxi/cortexa53"
+ },
+ "openembed_som7981": {
+  "channels": {
+   "beta": {
+    "sha256": "ea96db3ce54cc0c1b4dabdb49ea7f4e85eb17005fb7cc7cc5213bc18e08a996d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-openembed_som7981-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "OpenEmbed SOM7981",
+  "target": "mediatek/filogic"
+ },
+ "openfi_6c": {
+  "channels": {
+   "beta": {
+    "sha256": "25265eb4aeb61fde47995cf7a644152fdf4fb4ad80c9fa77bfeef878573399c1",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-openfi_6c-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "OpenFi 6c",
+  "target": "mediatek/filogic"
+ },
  "openmesh_a42": {
   "channels": {
    "beta": {
@@ -1654,6 +2770,18 @@
   },
   "name": "Open-Mesh A62",
   "target": "ipq40xx/generic"
+ },
+ "openwrt_one": {
+  "channels": {
+   "beta": {
+    "sha256": "982e8f5d31e2566615f78915dcfaed41ca2460c02da6ef9c934cc2247c1d6dd4",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-openwrt_one-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "OpenWrt One",
+  "target": "mediatek/filogic"
  },
  "p2w_r619ac-128m": {
   "channels": {
@@ -1691,6 +2819,30 @@
   "name": "pakedge WR-1",
   "target": "ipq40xx/generic"
  },
+ "pine64_pine64-plus": {
+  "channels": {
+   "beta": {
+    "sha256": "26a7fde1a90605d385ec8ef106d931e84b30c4b93ce70319b604c80420ec2805",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-pine64_pine64-plus-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Pine64 PINE A64+",
+  "target": "sunxi/cortexa53"
+ },
+ "pine64_sopine-baseboard": {
+  "channels": {
+   "beta": {
+    "sha256": "2c18f48a76cc119b5cedc7fb86d33b12a041c957569dd349868d79103577dc52",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-pine64_sopine-baseboard-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Pine64 SOPINE A64 Baseboard",
+  "target": "sunxi/cortexa53"
+ },
  "plasmacloud_pa1200": {
   "channels": {
    "beta": {
@@ -1714,6 +2866,42 @@
   },
   "name": "Plasma Cloud PA2200",
   "target": "ipq40xx/generic"
+ },
+ "prpl_haze": {
+  "channels": {
+   "beta": {
+    "sha256": "78774308be73aab97a35d5fc07441487c2f7f4feff29b34eb1ba5870dc968f1b",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-prpl_haze-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "prpl Foundation Haze (WNC LVRP)",
+  "target": "qualcommax/ipq807x"
+ },
+ "qihoo_360t7": {
+  "channels": {
+   "beta": {
+    "sha256": "53671fc7cadb62e873ab3855f7974dd94b280d18fd97b0eab6cb0c3e41967239",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-qihoo_360t7-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Qihoo 360T7 1.0",
+  "target": "mediatek/filogic"
+ },
+ "qnap_301w": {
+  "channels": {
+   "beta": {
+    "sha256": "61c127d4faae0ecebb0e64b998af3576cdae3bcca67d1855874f0c6921928962",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-qnap_301w-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "QNAP QHora-301W",
+  "target": "qualcommax/ipq807x"
  },
  "qxwlan_e2600ac-c1": {
   "channels": {
@@ -1739,6 +2927,54 @@
   "name": "Qxwlan E2600AC C2",
   "target": "ipq40xx/generic"
  },
+ "redmi_ax6": {
+  "channels": {
+   "beta": {
+    "sha256": "977f18277b907eb2e90d58377bd90939ba5ff8fa8fd4cda5a8334c9046b45f76",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-redmi_ax6-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Xiaomi Redmi AX6",
+  "target": "qualcommax/ipq807x"
+ },
+ "reyee_ax3200-e5": {
+  "channels": {
+   "beta": {
+    "sha256": "eac75096888c9415f6c17e492f59b96a7a8e04a769fafbe0ae35833959779499",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-reyee_ax3200-e5-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Reyee RG-E5 v1",
+  "target": "mediatek/mt7622"
+ },
+ "routerich_ax3000": {
+  "channels": {
+   "beta": {
+    "sha256": "81dac6524f129c73f0ccfdb479e5dbe0d407888881ac475cc7713887497d3246",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-routerich_ax3000-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Routerich AX3000",
+  "target": "mediatek/filogic"
+ },
+ "routerich_ax3000-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "17b51335726e1fd718ab4f62f26342854d532478730ebf9e6ec1e8c0a5d2789c",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-routerich_ax3000-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Routerich AX3000 v1",
+  "target": "mediatek/filogic"
+ },
  "rpi": {
   "channels": {
    "beta": {
@@ -1763,6 +2999,18 @@
   "name": "Raspberry Pi Foundation Raspberry Pi 2 B 1.0/1.1",
   "target": "bcm27xx/bcm2709"
  },
+ "rpi-3": {
+  "channels": {
+   "beta": {
+    "sha256": "d4278e7048637c6ed981331e36502dc1ec8e85141c79d9f8d8798f26db43173f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-rpi-3-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Raspberry Pi Foundation Raspberry Pi 3 Compute Module 3",
+  "target": "bcm27xx/bcm2710"
+ },
  "rpi-4": {
   "channels": {
    "beta": {
@@ -1774,6 +3022,30 @@
   },
   "name": "Raspberry Pi Foundation Raspberry Pi 4 B",
   "target": "bcm27xx/bcm2711"
+ },
+ "ruijie_rg-ew3200gx-pro": {
+  "channels": {
+   "beta": {
+    "sha256": "d8c4ee469f78cd9412491e215da058ca547ec8968b40a3b2d82f52ec045a930e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ruijie_rg-ew3200gx-pro-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ruijie RG-EW3200GX PRO v1",
+  "target": "mediatek/mt7622"
+ },
+ "ruijie_rg-x60-pro": {
+  "channels": {
+   "beta": {
+    "sha256": "5e80836ce53135c5ae610412a130c9135ac1e2128d8b320014c2ecf2be6fd9a1",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ruijie_rg-x60-pro-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ruijie RG-X60 PRO",
+  "target": "mediatek/filogic"
  },
  "sercomm_h500-s-lowi": {
   "channels": {
@@ -1834,6 +3106,102 @@
   },
   "name": "SKSpruce WIA3300-20",
   "target": "ipq40xx/generic"
+ },
+ "smartrg_sdg-841-t6": {
+  "channels": {
+   "beta": {
+    "sha256": "df5426a88f0344536d5882683459d1350aab01f0348a5d4b7e42d329fad38654",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-smartrg_sdg-841-t6-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SmartRG 841-t6",
+  "target": "mediatek/mt7622"
+ },
+ "smartrg_sdg-8612": {
+  "channels": {
+   "beta": {
+    "sha256": "afdc5ad825e4ae0577ab72b1c3ac69f4612029e526fbdefbc3a35295c992d25d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-smartrg_sdg-8612-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SmartRG SDG-8612",
+  "target": "mediatek/filogic"
+ },
+ "smartrg_sdg-8614": {
+  "channels": {
+   "beta": {
+    "sha256": "aa2086390aa6dc4338b8846581362bc999ee4b7b315de9add3efb7604c5e9eb7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-smartrg_sdg-8614-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SmartRG SDG-8614",
+  "target": "mediatek/filogic"
+ },
+ "smartrg_sdg-8622": {
+  "channels": {
+   "beta": {
+    "sha256": "f6805042d35e58d5342906a9d5703a8edda4b1af7fb3fa261d4f4a14b8af661f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-smartrg_sdg-8622-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SmartRG SDG-8622",
+  "target": "mediatek/filogic"
+ },
+ "smartrg_sdg-8632": {
+  "channels": {
+   "beta": {
+    "sha256": "400dd0944160f43fbb2f6306864d3864ae362604cf6139a52710e5fb321d1e61",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-smartrg_sdg-8632-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SmartRG SDG-8632",
+  "target": "mediatek/filogic"
+ },
+ "smartrg_sdg-8733": {
+  "channels": {
+   "beta": {
+    "sha256": "5f8f9c1db3143ef17247d511e08f4f555a609dc34cef8eb8bedc3974a49d6c1f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-smartrg_sdg-8733-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SmartRG SDG-8733",
+  "target": "mediatek/filogic"
+ },
+ "smartrg_sdg-8733a": {
+  "channels": {
+   "beta": {
+    "sha256": "9aff6a1b3d690a8286e1a5652909ed870f375e92e5dd7d3496909d81039db3c2",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-smartrg_sdg-8733a-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SmartRG SDG-8733A",
+  "target": "mediatek/filogic"
+ },
+ "smartrg_sdg-8734": {
+  "channels": {
+   "beta": {
+    "sha256": "26af42d99edcb2a51cf6eb8922a8e5ae3cde008957a1e317308bb68121d1bd67",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-smartrg_sdg-8734-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SmartRG SDG-8734",
+  "target": "mediatek/filogic"
  },
  "smartrg_sr505n": {
   "channels": {
@@ -1906,6 +3274,18 @@
   },
   "name": "Sophos RED 15w Rev 1",
   "target": "mpc85xx/p1010"
+ },
+ "spectrum_sax1v1k": {
+  "channels": {
+   "beta": {
+    "sha256": "f89cda15753f92de7fcddb22d8f23e791780daa43a30beb8a1b00eb8cd01ef0e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-spectrum_sax1v1k-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Spectrum SAX1V1K",
+  "target": "qualcommax/ipq807x"
  },
  "stm32mp135f-dk": {
   "channels": {
@@ -1991,6 +3371,30 @@
   "name": "Texas Instruments PandaBoard",
   "target": "omap/generic"
  },
+ "totolink_a8000ru": {
+  "channels": {
+   "beta": {
+    "sha256": "e92abdcc94299ac60a87ff7208a2673326357fb7dec1796e705cd6c876e7eaff",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-totolink_a8000ru-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TOTOLINK A8000RU",
+  "target": "mediatek/mt7622"
+ },
+ "totolink_x6000r": {
+  "channels": {
+   "beta": {
+    "sha256": "5375cf92fe0b804060f8f1ba3ae48f7c4d6c4e76f6f99324af6ccc0f6b67c033",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-totolink_x6000r-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TOTOLINK X6000R",
+  "target": "mediatek/filogic"
+ },
  "tp-link_td-w8968-v3": {
   "channels": {
    "beta": {
@@ -2002,6 +3406,18 @@
   },
   "name": "TP-Link TD-W8968 v3",
   "target": "bmips/bcm6318"
+ },
+ "tplink_archer-ax80-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "53a31d55ae92c25c56048452e1288fa5d7d9772655912360662a1a8e383dbf64",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-tplink_archer-ax80-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TP-Link AX80 v1 (US/RU/CA)",
+  "target": "mediatek/filogic"
  },
  "tplink_eap225-v5": {
   "channels": {
@@ -2015,6 +3431,18 @@
   "name": "TP-Link EAP225 v5",
   "target": "mediatek/mt7629"
  },
+ "tplink_eap660hd-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "cb671c76ba14c57df322a12c1373bfed749b1c91a81b09561b9db567ed809cf4",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-tplink_eap660hd-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TP-Link EAP660 HD v1",
+  "target": "qualcommax/ipq807x"
+ },
  "tplink_tl-wdr4900-v1": {
   "channels": {
    "beta": {
@@ -2026,6 +3454,54 @@
   },
   "name": "TP-Link TL-WDR4900 v1.0 / v1.3",
   "target": "mpc85xx/p1010"
+ },
+ "tplink_tl-xdr4288": {
+  "channels": {
+   "beta": {
+    "sha256": "6c4d391941dee968917b5a5ce39244379d4c107536dca6d4ddf7362b11c203c2",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-tplink_tl-xdr4288-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TP-Link TL-XDR4288",
+  "target": "mediatek/filogic"
+ },
+ "tplink_tl-xdr6086": {
+  "channels": {
+   "beta": {
+    "sha256": "6e3e5a17b7450a7f5335d4653bb73a3800898df7cbc75b9b7cdee05fb3c625b7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-tplink_tl-xdr6086-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TP-Link TL-XDR6086",
+  "target": "mediatek/filogic"
+ },
+ "tplink_tl-xdr6088": {
+  "channels": {
+   "beta": {
+    "sha256": "ee0d7552baf366136136fe5235a79372c949971ade40c864979c361c1b472b48",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-tplink_tl-xdr6088-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TP-Link TL-XDR6088",
+  "target": "mediatek/filogic"
+ },
+ "tplink_tl-xtr8488": {
+  "channels": {
+   "beta": {
+    "sha256": "3fc0008a737415d1a36d077beaebb2f808aeb709a21fa095f4c2b2e3dfc53168",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-tplink_tl-xtr8488-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TP-Link TL-XTR8488",
+  "target": "mediatek/filogic"
  },
  "ubnt_edgerouter": {
   "channels": {
@@ -2075,6 +3551,54 @@
   "name": "Ubiquiti EdgeRouter Lite",
   "target": "octeon/generic"
  },
+ "ubnt_unifi-6-lr-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "ac236bcc0b3e25c23d757be8f4bb9fc9ba2dbefb92e9454c52fd04992e867703",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ubnt_unifi-6-lr-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ubiquiti UniFi 6 LR v1",
+  "target": "mediatek/mt7622"
+ },
+ "ubnt_unifi-6-lr-v2": {
+  "channels": {
+   "beta": {
+    "sha256": "9b5e20290ae633703fff52f5b8ec3b54293a54223c76bcd1b59dc95669c6d5b0",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ubnt_unifi-6-lr-v2-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ubiquiti UniFi 6 LR v2",
+  "target": "mediatek/mt7622"
+ },
+ "ubnt_unifi-6-lr-v3": {
+  "channels": {
+   "beta": {
+    "sha256": "2ccf652274ecb8bcaee3811fdca841712f983dccca999cbf8f19dcc2ac7cc482",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ubnt_unifi-6-lr-v3-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ubiquiti UniFi 6 LR v3",
+  "target": "mediatek/mt7622"
+ },
+ "ubnt_unifi-6-plus": {
+  "channels": {
+   "beta": {
+    "sha256": "4407e14ed021edca60d034070617e5481618afcd0987bf7000097ed0ec81cd0b",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ubnt_unifi-6-plus-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ubiquiti UniFi 6 Plus",
+  "target": "mediatek/filogic"
+ },
  "ubnt_unifi-usg": {
   "channels": {
    "beta": {
@@ -2111,6 +3635,30 @@
   "name": "AsiaRF AP7623-A02",
   "target": "mediatek/mt7623"
  },
+ "unielec_u7981-01-emmc": {
+  "channels": {
+   "beta": {
+    "sha256": "0b9558ffd1612cee0c682f5cad0bc3b4e14455385fc5c33941b55932ac449074",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-unielec_u7981-01-emmc-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "UniElec U7981-01 eMMC",
+  "target": "mediatek/filogic"
+ },
+ "unielec_u7981-01-nand": {
+  "channels": {
+   "beta": {
+    "sha256": "a04305db6e410b28fe5e9a0160a6ef450f6280b18642c3bfe21765d3bd068580",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-unielec_u7981-01-nand-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "UniElec U7981-01 NAND",
+  "target": "mediatek/filogic"
+ },
  "wallys_dr40x9": {
   "channels": {
    "beta": {
@@ -2134,6 +3682,42 @@
   },
   "name": "WatchGuard Firebox T10-W (DS3AE3)",
   "target": "mpc85xx/p1010"
+ },
+ "wavlink_wl-wn536ax6-a": {
+  "channels": {
+   "beta": {
+    "sha256": "3a6befc843c6f748d3207b93ff2bc573b331dc1cc5f8a2596a0f90e7523890ce",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-wavlink_wl-wn536ax6-a-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "WAVLINK WL-WN536AX6 Rev A",
+  "target": "mediatek/filogic"
+ },
+ "wavlink_wl-wn573hx3": {
+  "channels": {
+   "beta": {
+    "sha256": "14f48d06e00bc72e00efa50853ab49c4550485b68e503949466d1acfa13aea3c",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-wavlink_wl-wn573hx3-1.2.8-beta+c6ab7d0-squashfs-WN573HX3-sysupgrade.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "WAVLINK WL-WN573HX3",
+  "target": "mediatek/filogic"
+ },
+ "wavlink_wl-wn586x3": {
+  "channels": {
+   "beta": {
+    "sha256": "e929abc9e9d8fb4fcdb831df2829957a602e2bdd5d0e403d8acc5d77fd2115bc",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-wavlink_wl-wn586x3-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "WAVLINK WL-WN586X3 Rev .a",
+  "target": "mediatek/filogic"
  },
  "widora_mangopi-mq-pro": {
   "channels": {
@@ -2171,6 +3755,78 @@
   "name": "x86 PC (32-bit)",
   "target": "x86/generic"
  },
+ "xiaomi_ax3600": {
+  "channels": {
+   "beta": {
+    "sha256": "4adbaca39d42fd237bed889d11e9707c27f5d21d1c1b3146f860b37278c79fa1",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-xiaomi_ax3600-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Xiaomi Mi AIoT Router AX3600",
+  "target": "qualcommax/ipq807x"
+ },
+ "xiaomi_ax9000": {
+  "channels": {
+   "beta": {
+    "sha256": "f71f4a2fceef6e14565403a6ae231c779956f25c61770c1ba0a74c169705ab86",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-xiaomi_ax9000-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Xiaomi AX9000",
+  "target": "qualcommax/ipq807x"
+ },
+ "xiaomi_mi-router-ax3000t": {
+  "channels": {
+   "beta": {
+    "sha256": "aaa0ba4458ca8e50c4ef08f3ba5e77bb78dae2eb2984879d9bf27dca75fc07cb",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-xiaomi_mi-router-ax3000t-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Xiaomi AX3000T RD23 / RD03",
+  "target": "mediatek/filogic"
+ },
+ "xiaomi_mi-router-wr30u-stock": {
+  "channels": {
+   "beta": {
+    "sha256": "893083601ae56b83a7e284a3688b7c419ffa23840ee27899c14810ceedb98079",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-xiaomi_mi-router-wr30u-stock-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Xiaomi WR30U China Unicom",
+  "target": "mediatek/filogic"
+ },
+ "xiaomi_redmi-router-ax6000-stock": {
+  "channels": {
+   "beta": {
+    "sha256": "b90bb14f79d03fec776d653cca63f4265e80467eb7d80192b38372dc1d12d904",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-xiaomi_redmi-router-ax6000-stock-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Xiaomi Redmi AX6000",
+  "target": "mediatek/filogic"
+ },
+ "xiaomi_redmi-router-ax6s": {
+  "channels": {
+   "beta": {
+    "sha256": "0626fa9ea6a2dec92f4dae144025e55d6a2f659ed81bf46f4cc51fa8aa2e0a6a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-xiaomi_redmi-router-ax6s-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Xiaomi AX3200",
+  "target": "mediatek/mt7622"
+ },
  "xunlong_orangepi-2": {
   "channels": {
    "beta": {
@@ -2195,6 +3851,18 @@
   "name": "xunlong_orangepi-one",
   "target": "sunxi/cortexa7"
  },
+ "xunlong_orangepi-one-plus": {
+  "channels": {
+   "beta": {
+    "sha256": "414fb58b53d688866e510c71c314ce1bfa3156b73bee8506608c4d0fb888d8f7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-orangepi-one-plus-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "xunlong_orangepi-one-plus",
+  "target": "sunxi/cortexa53"
+ },
  "xunlong_orangepi-pc": {
   "channels": {
    "beta": {
@@ -2218,6 +3886,18 @@
   },
   "name": "xunlong_orangepi-pc-plus",
   "target": "sunxi/cortexa7"
+ },
+ "xunlong_orangepi-pc2": {
+  "channels": {
+   "beta": {
+    "sha256": "5963081fc6a4219fc860200a0ce6759498ccafff8618ceffa59e318c6acb3f5f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-orangepi-pc2-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "xunlong_orangepi-pc2",
+  "target": "sunxi/cortexa53"
  },
  "xunlong_orangepi-plus": {
   "channels": {
@@ -2255,6 +3935,66 @@
   "name": "xunlong_orangepi-zero",
   "target": "sunxi/cortexa7"
  },
+ "xunlong_orangepi-zero-plus": {
+  "channels": {
+   "beta": {
+    "sha256": "6aa1312e47f40680679da54be64c1a6bf4b534c786f27abbec9e2dc22adbca4d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-orangepi-zero-plus-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "xunlong_orangepi-zero-plus",
+  "target": "sunxi/cortexa53"
+ },
+ "xunlong_orangepi-zero2": {
+  "channels": {
+   "beta": {
+    "sha256": "f77210b61066e23675ff6724abcc89f6bdc8fa34aff75d7bd034ffed25be53ec",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-orangepi-zero2-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "xunlong_orangepi-zero2",
+  "target": "sunxi/cortexa53"
+ },
+ "xunlong_orangepi-zero3": {
+  "channels": {
+   "beta": {
+    "sha256": "fdc963463f1f21888520827e4e5c6a299c1a8ec3578752dd80531da6cdc6968a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-orangepi-zero3-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "xunlong_orangepi-zero3",
+  "target": "sunxi/cortexa53"
+ },
+ "yuncore_ax835": {
+  "channels": {
+   "beta": {
+    "sha256": "7ccc756d2fe062f719e5ca500885ef09656bb3bfb5957f04d3b85b401606a25a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-yuncore_ax835-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "YunCore AX835",
+  "target": "mediatek/filogic"
+ },
+ "yuncore_ax880": {
+  "channels": {
+   "beta": {
+    "sha256": "8a3760cd04149af5a7083e8afdf8544b439ea2aafb20477bff5cb739e8014261",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-yuncore_ax880-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "YunCore AX880",
+  "target": "qualcommax/ipq807x"
+ },
  "yyets_le1": {
   "channels": {
    "beta": {
@@ -2267,6 +4007,54 @@
   "name": "YYeTs LE1",
   "target": "ipq40xx/generic"
  },
+ "zbtlink_zbt-z800ax": {
+  "channels": {
+   "beta": {
+    "sha256": "d0dfcf79285c8d64f97d090b3dadb9e10805050b0883c5f9d46d59469dfd6f80",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zbtlink_zbt-z800ax-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ZBT ZBT-Z800AX",
+  "target": "qualcommax/ipq807x"
+ },
+ "zbtlink_zbt-z8102ax": {
+  "channels": {
+   "beta": {
+    "sha256": "b6b71b0986dae5ddf034b38c749e3b24f6660a536a776b06136554940497cdcb",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zbtlink_zbt-z8102ax-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ZBT ZBT-Z8102AX v1",
+  "target": "mediatek/filogic"
+ },
+ "zbtlink_zbt-z8102ax-v2": {
+  "channels": {
+   "beta": {
+    "sha256": "a9996d04ea452156b25fac28750b4b2d86389bab2e7eb64344db3ac63fde5ff6",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zbtlink_zbt-z8102ax-v2-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ZBT ZBT-Z8102AX v2",
+  "target": "mediatek/filogic"
+ },
+ "zbtlink_zbt-z8103ax": {
+  "channels": {
+   "beta": {
+    "sha256": "c1b0efe984efa9014a3101481dcc95d73a52147a919ded2fef0e93e2ced1bd10",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zbtlink_zbt-z8103ax-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ZBT ZBT-Z8103AX",
+  "target": "mediatek/filogic"
+ },
  "zte_mf18a": {
   "channels": {
    "beta": {
@@ -2278,6 +4066,18 @@
   },
   "name": "ZTE MF18A",
   "target": "ipq40xx/generic"
+ },
+ "zte_mf269": {
+  "channels": {
+   "beta": {
+    "sha256": "51300b5ffa7955bd8333a57ba2a22bf5fd36d3ef3971988864c3081431577073",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zte_mf269-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ZTE MF269",
+  "target": "qualcommax/ipq807x"
  },
  "zte_mf282plus": {
   "channels": {
@@ -2351,6 +4151,42 @@
   "name": "ZTE MF289F",
   "target": "ipq40xx/generic"
  },
+ "zyxel_ex5601-t0-stock": {
+  "channels": {
+   "beta": {
+    "sha256": "a5eb800370eb7226288563ffc01c104b9da5f3373b6dd2eda67995e4558514e7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zyxel_ex5601-t0-stock-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ZyXEL EX5601 T0",
+  "target": "mediatek/filogic"
+ },
+ "zyxel_ex5601-t0-ubootmod": {
+  "channels": {
+   "beta": {
+    "sha256": "badcc8b45c0559f5d4c2cbf25c1ff3ec446508f3711d6906322b50d681066382",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zyxel_ex5601-t0-ubootmod-1.2.8-beta+c6ab7d0-squashfs-sysupgrade.itb",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ZyXEL T-56",
+  "target": "mediatek/filogic"
+ },
+ "zyxel_ex5700-telenor": {
+  "channels": {
+   "beta": {
+    "sha256": "e616efb55417b4f446a1c0d049faaf394ddba4a8010320093679b3cc3ae6e1d1",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zyxel_ex5700-telenor-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ZyXEL EX5700 (Telenor)",
+  "target": "mediatek/filogic"
+ },
  "zyxel_nbg6617": {
   "channels": {
    "beta": {
@@ -2362,5 +4198,29 @@
   },
   "name": "ZyXEL NBG6617",
   "target": "ipq40xx/generic"
+ },
+ "zyxel_nbg7815": {
+  "channels": {
+   "beta": {
+    "sha256": "0e0c502d69b93ac43a63e18828e2ca3c38eb36ce74686e0deaddb35b79b15e15",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zyxel_nbg7815-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ZyXEL NBG7815 (Armor G5)",
+  "target": "qualcommax/ipq807x"
+ },
+ "zyxel_nwa50ax-pro": {
+  "channels": {
+   "beta": {
+    "sha256": "f1097f1692c659021654c39dd0c4aee7737e748c1744feab4c1292fcb85eedf4",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zyxel_nwa50ax-pro-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ZyXEL NWA90AX Pro",
+  "target": "mediatek/filogic"
  }
 }
