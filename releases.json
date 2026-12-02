@@ -527,6 +527,18 @@
   "name": "Globalscale Mirabox",
   "target": "mvebu/cortexa9"
  },
+ "globalscale_mochabin": {
+  "channels": {
+   "beta": {
+    "sha256": "38c918dde5f46eba74ad8ca6551d364e91718fa909238950fe1deee804bfb54a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-globalscale_mochabin-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Globalscale MOCHAbin",
+  "target": "mvebu/cortexa72"
+ },
  "google_wifi": {
   "channels": {
    "beta": {
@@ -538,6 +550,30 @@
   },
   "name": "Google Wifi NLS-1304-25",
   "target": "ipq40xx/chromium"
+ },
+ "iei_puzzle-m901": {
+  "channels": {
+   "beta": {
+    "sha256": "66635c8ef84ae2051b16a70a6d3608500cd4ab3d3b2d40803adc59152baffdaa",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-iei_puzzle-m901-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "IEI PUZZLE-M901 v1",
+  "target": "mvebu/cortexa72"
+ },
+ "iei_puzzle-m902": {
+  "channels": {
+   "beta": {
+    "sha256": "47e9dd0f40d1a87737d2c6f9f2525c8e4dc1f504cdcba8aa191fa45155330772",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-iei_puzzle-m902-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "IEI PUZZLE-M902 v1",
+  "target": "mvebu/cortexa72"
  },
  "iij_sa-w2": {
   "channels": {
@@ -815,6 +851,18 @@
   "name": "Marvell Armada A385 DB AP",
   "target": "mvebu/cortexa9"
  },
+ "marvell_armada7040-db": {
+  "channels": {
+   "beta": {
+    "sha256": "625e9e50f4d1d0b20f1f19bb071da30d3cfce94fa24bf9b9bc8a7e68a4982f59",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-marvell_armada7040-db-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Marvell DB-88F7040-Modular",
+  "target": "mvebu/cortexa72"
+ },
  "marvell_axp-db": {
   "channels": {
    "beta": {
@@ -826,6 +874,30 @@
   },
   "name": "Marvell Marvell Armada XP Evaluation Board DB-78460-BP",
   "target": "mvebu/cortexa9"
+ },
+ "marvell_macchiatobin-doubleshot": {
+  "channels": {
+   "beta": {
+    "sha256": "33c87500c217d29c6bdb514c230aede824bfbd006394cfdebd3e3d024c253b09",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-marvell_macchiatobin-doubleshot-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Marvell MACCHIATObin Double Shot",
+  "target": "mvebu/cortexa72"
+ },
+ "marvell_macchiatobin-singleshot": {
+  "channels": {
+   "beta": {
+    "sha256": "3798b287a89e8105763c85a3238370aa3780b47c919818209e689a706d87bbdc",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-marvell_macchiatobin-singleshot-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Marvell MACCHIATObin Single Shot",
+  "target": "mvebu/cortexa72"
  },
  "meraki_mr26": {
   "channels": {
@@ -934,6 +1006,18 @@
   },
   "name": "MikroTik RBD53GR-5HacD2HnD (hAP ac3 LTE6)",
   "target": "ipq40xx/mikrotik"
+ },
+ "mikrotik_rb5009": {
+  "channels": {
+   "beta": {
+    "sha256": "9a1c9a7845b62405535cc485e0a0a3e0d28d58a4a324c5799817bc908e4a0ea0",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-mikrotik_rb5009-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "MikroTik RB5009UG+S+IN",
+  "target": "mvebu/cortexa72"
  },
  "mikrotik_sxtsq-5-ac": {
   "channels": {
@@ -1271,6 +1355,18 @@
   "name": "Raspberry Pi Foundation Raspberry Pi 2 B 1.0/1.1",
   "target": "bcm27xx/bcm2709"
  },
+ "rpi-4": {
+  "channels": {
+   "beta": {
+    "sha256": "b0158d42f10e1ff8c300b74485618f39fcc24623d3ecba77e32557d0a400d894",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-rpi-4-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Raspberry Pi Foundation Raspberry Pi 4 B",
+  "target": "bcm27xx/bcm2711"
+ },
  "skspruce_wia3300-20": {
   "channels": {
    "beta": {
@@ -1294,6 +1390,18 @@
   },
   "name": "SolidRun ClearFog Base",
   "target": "mvebu/cortexa9"
+ },
+ "solidrun_clearfog-pro": {
+  "channels": {
+   "beta": {
+    "sha256": "fa26a7e39f5535043398f929a42c15146e55b47c97385e05e0f375aa308c7263",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-solidrun_clearfog-pro-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SolidRun ClearFog CN9130 Pro",
+  "target": "mvebu/cortexa72"
  },
  "solidrun_clearfog-pro-a1": {
   "channels": {
