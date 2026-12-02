@@ -3059,6 +3059,18 @@
   "name": "Raspberry Pi Foundation Raspberry Pi 4 B",
   "target": "bcm27xx/bcm2711"
  },
+ "rpi-5": {
+  "channels": {
+   "beta": {
+    "sha256": "175ffc000d7860b2b7f297ed6094ba892461c8f10487baff1a18a0a6c47a1475",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-rpi-5-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Raspberry Pi Foundation Raspberry Pi 5",
+  "target": "bcm27xx/bcm2712"
+ },
  "ruijie_rg-ew3200gx-pro": {
   "channels": {
    "beta": {
