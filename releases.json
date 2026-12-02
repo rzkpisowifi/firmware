@@ -35,6 +35,18 @@
   "name": "8devices Jalapeno",
   "target": "ipq40xx/generic"
  },
+ "actiontec_t1200h": {
+  "channels": {
+   "beta": {
+    "sha256": "824dd9944da5a4f14363a9fb3c5c67accf42b2dae6e9a00e3602e21f03adbb43",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-actiontec_t1200h-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Actiontec T1200H",
+  "target": "bmips/bcm63268"
+ },
  "aerohive_br200-wp": {
   "channels": {
    "beta": {
@@ -82,6 +94,18 @@
   },
   "name": "Allwinner Nezha",
   "target": "d1/generic"
+ },
+ "arcadyan_ar7516": {
+  "channels": {
+   "beta": {
+    "sha256": "40062bd2e6becc48fe75054dab3ee0ee3d13066a8de3b6111ca33a3600fa07c3",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-arcadyan_ar7516-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Arcadyan / Astoria AR7516",
+  "target": "bmips/bcm6328"
  },
  "aruba_ap-303": {
   "channels": {
@@ -262,6 +286,30 @@
   },
   "name": "CompuLab TrimSlice",
   "target": "tegra/generic"
+ },
+ "comtrend_vg-8050": {
+  "channels": {
+   "beta": {
+    "sha256": "bf1c94ed3994830dea33e5fd7d14356712974e1f2813eee676ff765f866872bb",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-comtrend_vg-8050-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Comtrend VG-8050",
+  "target": "bmips/bcm63268"
+ },
+ "comtrend_wap-5813n": {
+  "channels": {
+   "beta": {
+    "sha256": "5f51c4d1b1034d6498de9e3a4d10af5a062c9fbd1fbb8744b9c5236058c2b83e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-comtrend_wap-5813n-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Comtrend WAP-5813n",
+  "target": "bmips/bcm6368"
  },
  "cubietech_a10-cubieboard": {
   "channels": {
@@ -1631,6 +1679,42 @@
   "name": "Raspberry Pi Foundation Raspberry Pi 4 B",
   "target": "bcm27xx/bcm2711"
  },
+ "sercomm_h500-s-lowi": {
+  "channels": {
+   "beta": {
+    "sha256": "d0cd1c69f97288a16d22d68da987caeac9a6d8488d6aef561e7b75de0c899b14",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-sercomm_h500-s-lowi-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Sercomm H500-s lowi v1",
+  "target": "bmips/bcm63268"
+ },
+ "sercomm_h500-s-vfes": {
+  "channels": {
+   "beta": {
+    "sha256": "008ccd8d464db54c8ab3d5379cd4e544871d023f396b073f69983863edda2d37",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-sercomm_h500-s-vfes-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Sercomm H500-s vfes v1",
+  "target": "bmips/bcm63268"
+ },
+ "sercomm_shg2500": {
+  "channels": {
+   "beta": {
+    "sha256": "2854778a7a234bf1b714f777cd2231d895299b957ba0d9b9e767e2ccd024202f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-sercomm_shg2500-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Sercomm SHG2500 vfes",
+  "target": "bmips/bcm63268"
+ },
  "sipeed_lichee-rv-dock": {
   "channels": {
    "beta": {
@@ -1654,6 +1738,18 @@
   },
   "name": "SKSpruce WIA3300-20",
   "target": "ipq40xx/generic"
+ },
+ "smartrg_sr505n": {
+  "channels": {
+   "beta": {
+    "sha256": "3ac0b271c69ffe9b6e6c29156099bf5a967c21e5c3937f1ef29df60992fa86d1",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-smartrg_sr505n-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SmartRG SR505n",
+  "target": "bmips/bcm63268"
  },
  "solidrun_clearfog-base-a1": {
   "channels": {
@@ -1798,6 +1894,18 @@
   },
   "name": "Texas Instruments PandaBoard",
   "target": "omap/generic"
+ },
+ "tp-link_td-w8968-v3": {
+  "channels": {
+   "beta": {
+    "sha256": "211fd311b6fcebb0b2ea8651dc6c91eb864e95a9401b4b47bab6d972d86d11d7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-tp-link_td-w8968-v3-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TP-Link TD-W8968 v3",
+  "target": "bmips/bcm6318"
  },
  "tplink_tl-wdr4900-v1": {
   "channels": {
