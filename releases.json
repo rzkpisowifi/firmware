@@ -815,6 +815,18 @@
   "name": "Iomega iConnect",
   "target": "kirkwood/generic"
  },
+ "iptime_a6004mx": {
+  "channels": {
+   "beta": {
+    "sha256": "8a481ed665abd812b073fabca859b6610d298d30dd847de51e4e9ac997ff99bf",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-iptime_a6004mx-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ipTIME A6004MX",
+  "target": "mediatek/mt7629"
+ },
  "itus_shield-router": {
   "channels": {
    "beta": {
@@ -934,6 +946,18 @@
   },
   "name": "Linksys EA6350 v3 (civic)",
   "target": "ipq40xx/generic"
+ },
+ "linksys_ea7500-v3": {
+  "channels": {
+   "beta": {
+    "sha256": "54385e93a11113d0eb94c878a07d3205cbdeba14e79c4f1b97f0c889558c9bc8",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_ea7500-v3-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys EA7500 v3",
+  "target": "mediatek/mt7629"
  },
  "linksys_ea8300": {
   "channels": {
@@ -1366,6 +1390,18 @@
   },
   "name": "MobiPromo CM520-79F",
   "target": "ipq40xx/generic"
+ },
+ "netgear_ex6250-v2": {
+  "channels": {
+   "beta": {
+    "sha256": "169d736d9dc5c4e4463512a93a2bd37bc28376294672d9be96fe7472203d98d5",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-netgear_ex6250-v2-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NETGEAR EX6470",
+  "target": "mediatek/mt7629"
  },
  "netgear_lbr20": {
   "channels": {
@@ -1966,6 +2002,18 @@
   },
   "name": "TP-Link TD-W8968 v3",
   "target": "bmips/bcm6318"
+ },
+ "tplink_eap225-v5": {
+  "channels": {
+   "beta": {
+    "sha256": "cd55686fa815687cf199f88ae076b79843410bd50188e17e0e0a8f7d6bf804cd",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-tplink_eap225-v5-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TP-Link EAP225 v5",
+  "target": "mediatek/mt7629"
  },
  "tplink_tl-wdr4900-v1": {
   "channels": {
