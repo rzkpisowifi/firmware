@@ -191,6 +191,30 @@
   "name": "Cell C RTL30VW",
   "target": "ipq40xx/generic"
  },
+ "checkpoint_l-50": {
+  "channels": {
+   "beta": {
+    "sha256": "e0d9e2d78177bd7990c3020d42b9bb91a7a836c6386c6b11b8fd9b75a46cc7a3",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-checkpoint_l-50-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Check Point L-50",
+  "target": "kirkwood/generic"
+ },
+ "cisco_on100": {
+  "channels": {
+   "beta": {
+    "sha256": "349d3b607039dbd1c0c488007e53e7fc1e85411464997bcf373a2c356f38aaf5",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cisco_on100-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cisco ON100-K9 V01",
+  "target": "kirkwood/generic"
+ },
  "cisco_vedge1000": {
   "channels": {
    "beta": {
@@ -286,6 +310,18 @@
   },
   "name": "Edge-corE ECW5211",
   "target": "ipq40xx/generic"
+ },
+ "endian_4i-edge-200": {
+  "channels": {
+   "beta": {
+    "sha256": "1ff089f1f6ba5be4a1ebfa16886f5c41dfb00ca416edf3a41c1d7dae95fb52fd",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-endian_4i-edge-200-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Endian Endian 4i Edge 200",
+  "target": "kirkwood/generic"
  },
  "engenius_eap1300": {
   "channels": {
@@ -611,6 +647,18 @@
   "name": "IIJ SA-W2",
   "target": "mvebu/cortexa9"
  },
+ "iom_iconnect-1.1": {
+  "channels": {
+   "beta": {
+    "sha256": "e4ebc8eccd3a37da88a7bc9ef4e2fb0e51b62745546064d700c9292f6434166e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-iom_iconnect-1.1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Iomega iConnect",
+  "target": "kirkwood/generic"
+ },
  "itus_shield-router": {
   "channels": {
    "beta": {
@@ -682,6 +730,30 @@
   },
   "name": "Linksprite pcDuino3 nano",
   "target": "sunxi/cortexa7"
+ },
+ "linksys_e4200-v2": {
+  "channels": {
+   "beta": {
+    "sha256": "cc79fa0dfbf1efb8ad798a7a1b3c2d42c1c3caf4fc3e3c6786134de4f5e2e15d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_e4200-v2-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys E4200 v2",
+  "target": "kirkwood/generic"
+ },
+ "linksys_ea4500": {
+  "channels": {
+   "beta": {
+    "sha256": "9b5d16c24fd90cfd8a00fab7ced73461a9c673dbb314f39238455240b5b6a48e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_ea4500-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys EA4500 v2",
+  "target": "kirkwood/generic"
  },
  "linksys_ea6350v3": {
   "channels": {
