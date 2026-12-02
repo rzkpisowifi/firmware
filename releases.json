@@ -1247,6 +1247,18 @@
   "name": "EZVIZ CS-W3-WD1200G EUP",
   "target": "ipq40xx/generic"
  },
+ "firefly_roc-rk3328-cc": {
+  "channels": {
+   "beta": {
+    "sha256": "39a4ef7633569384771c5dfe5edd181e89d01f008c7a442632b788e08b56958c",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-firefly_roc-rk3328-cc-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Firefly ROC-RK3328-CC",
+  "target": "rockchip/armv8"
+ },
  "fortinet_fap-421e": {
   "channels": {
    "beta": {
@@ -1343,6 +1355,18 @@
   "name": "Evaluation boards / unbranded boards P2020RDB",
   "target": "mpc85xx/p2020"
  },
+ "friendlyarm_nanopc-t4": {
+  "channels": {
+   "beta": {
+    "sha256": "4d8baaa04be1e42edfc425a47258da2521d1645b03211c63ae41d4987e047432",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopc-t4-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPC-T4",
+  "target": "rockchip/armv8"
+ },
  "friendlyarm_nanopi-m1-plus": {
   "channels": {
    "beta": {
@@ -1427,6 +1451,102 @@
   "name": "FriendlyARM NanoPi R1S H5",
   "target": "sunxi/cortexa53"
  },
+ "friendlyarm_nanopi-r2c": {
+  "channels": {
+   "beta": {
+    "sha256": "467a0386d35c2f7de59dad2ba031aa5d8871de393f5cd8369558459c2226521c",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-r2c-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi R2C",
+  "target": "rockchip/armv8"
+ },
+ "friendlyarm_nanopi-r2c-plus": {
+  "channels": {
+   "beta": {
+    "sha256": "c22d2f5e313a156265056f37fb243b345c4f6ed81f68ba6c2ca3fb4e29967a64",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-r2c-plus-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi R2C Plus",
+  "target": "rockchip/armv8"
+ },
+ "friendlyarm_nanopi-r2s": {
+  "channels": {
+   "beta": {
+    "sha256": "24aeedcfed2141a86894c135b29fa2ed8898cd46c119112eb976da37f0cba16f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-r2s-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi R2S v1",
+  "target": "rockchip/armv8"
+ },
+ "friendlyarm_nanopi-r3s": {
+  "channels": {
+   "beta": {
+    "sha256": "1212deaf580722ab70ae6dfe897bc71e58f337ce4619a2eae85c2cbadb87f511",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-r3s-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi R3S",
+  "target": "rockchip/armv8"
+ },
+ "friendlyarm_nanopi-r4s": {
+  "channels": {
+   "beta": {
+    "sha256": "c7eeb24f58df1fd17ac740af54b9ec549bf79b16423c45b2c94b638c28a96b38",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-r4s-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi R4S",
+  "target": "rockchip/armv8"
+ },
+ "friendlyarm_nanopi-r4s-enterprise": {
+  "channels": {
+   "beta": {
+    "sha256": "8989bebdaf2fce2decfe00b5421dd163bc0d1c2b8a08683821bb3c234bf489f8",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-r4s-enterprise-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi R4S Enterprise Edition",
+  "target": "rockchip/armv8"
+ },
+ "friendlyarm_nanopi-r5c": {
+  "channels": {
+   "beta": {
+    "sha256": "17104bf4d1341aaa81e40e9e4426347eccaef6e927775639290ba2d1a7d7e156",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-r5c-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi R5C",
+  "target": "rockchip/armv8"
+ },
+ "friendlyarm_nanopi-r5s": {
+  "channels": {
+   "beta": {
+    "sha256": "0cf75166de81b45364b2cd4cb84a42e54916973ecadcf9bd337e5f4941d428c2",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-r5s-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "FriendlyARM NanoPi R5S",
+  "target": "rockchip/armv8"
+ },
  "friendlyarm_zeropi": {
   "channels": {
    "beta": {
@@ -1438,6 +1558,42 @@
   },
   "name": "FriendlyARM ZeroPi",
   "target": "sunxi/cortexa7"
+ },
+ "fsl_ls1012a-frdm": {
+  "channels": {
+   "beta": {
+    "sha256": "e5a468b1f1c1d01d631daf32acf817cc5b0d54f4e513811c84bf45822c7cf3a0",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-fsl_ls1012a-frdm-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NXP FRDM-LS1012A",
+  "target": "layerscape/armv8_64b"
+ },
+ "fsl_ls1012a-frwy-sdboot": {
+  "channels": {
+   "beta": {
+    "sha256": "bf0d1691b8e77c21e9dbd805eaa1f2103fe9bb45a25bbbd08c3149e3e3aecbca",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-fsl_ls1012a-frwy-sdboot-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NXP FRWY-LS1012A",
+  "target": "layerscape/armv8_64b"
+ },
+ "fsl_ls1012a-rdb": {
+  "channels": {
+   "beta": {
+    "sha256": "0224bfa3e8bc74d8067745335d2d592d94c7acf1755456d7bf6aff7e6f101b4d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-fsl_ls1012a-rdb-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "NXP LS1012ARDB",
+  "target": "layerscape/armv8_64b"
  },
  "fsl_ls1021a-iot-sdboot": {
   "channels": {
@@ -1907,6 +2063,18 @@
   "name": "Libre Computer ALL-H3-CC H5",
   "target": "sunxi/cortexa53"
  },
+ "linkease_easepi-r1": {
+  "channels": {
+   "beta": {
+    "sha256": "271c7a24bad7f98f041cf5c4934dff9dd715f74611874f2971c15ec6e7298c9f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linkease_easepi-r1-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "LinkEase EasePi R1",
+  "target": "rockchip/armv8"
+ },
  "linksprite_a10-pcduino": {
   "channels": {
    "beta": {
@@ -2254,6 +2422,18 @@
   },
   "name": "Luma WRTQ-329ACN",
   "target": "ipq40xx/generic"
+ },
+ "lunzn_fastrhino-r66s": {
+  "channels": {
+   "beta": {
+    "sha256": "c0d20ae37f3058e3fead479fe783ece84ebb965042e2fdd239b358752633622a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-lunzn_fastrhino-r66s-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Lunzn FastRhino R66S",
+  "target": "rockchip/armv8"
  },
  "marvell_a370-db": {
   "channels": {
@@ -3203,6 +3383,30 @@
   "name": "Pine64 PINE A64+",
   "target": "sunxi/cortexa53"
  },
+ "pine64_rock64": {
+  "channels": {
+   "beta": {
+    "sha256": "648bfb2b8d54d2f2a1ae02ca66699dda62dee28aa5b7a778e24d0ca74c7c7f14",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-pine64_rock64-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Pine64 Rock64",
+  "target": "rockchip/armv8"
+ },
+ "pine64_rockpro64": {
+  "channels": {
+   "beta": {
+    "sha256": "6e55034977127f424cd53bb8a8db1f4532a35c48cb40437d889e78c8f2ace76f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-pine64_rockpro64-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Pine64 RockPro64 2.1",
+  "target": "rockchip/armv8"
+ },
  "pine64_sopine-baseboard": {
   "channels": {
    "beta": {
@@ -3322,6 +3526,162 @@
   },
   "name": "Qxwlan E2600AC C2",
   "target": "ipq40xx/generic"
+ },
+ "radxa_cm3-io": {
+  "channels": {
+   "beta": {
+    "sha256": "6ae9e9ec7f38d91a50efdbfde103bb877116df8abc6fbfa3ff847c954feca36c",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_cm3-io-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa CM3 IO",
+  "target": "rockchip/armv8"
+ },
+ "radxa_e25": {
+  "channels": {
+   "beta": {
+    "sha256": "4a82f82bd679744d76999071c134ad0268df1f1d498675f2cf09553c9c6d95f5",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_e25-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa E25",
+  "target": "rockchip/armv8"
+ },
+ "radxa_rock-3a": {
+  "channels": {
+   "beta": {
+    "sha256": "a490075527db3d76b42e52967908726b92f86240a7bd247899db6c04f77995c3",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_rock-3a-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa Rock 3A",
+  "target": "rockchip/armv8"
+ },
+ "radxa_rock-3b": {
+  "channels": {
+   "beta": {
+    "sha256": "f9762cb5a35942b8ad7b3b6630df57c83767d65f8157f0abbba59fab3c6b5c36",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_rock-3b-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa Rock 3B",
+  "target": "rockchip/armv8"
+ },
+ "radxa_rock-3c": {
+  "channels": {
+   "beta": {
+    "sha256": "d2e489a806bf15e3adf6dc81756c223e30d7ada2ad7763979158db84fad57fdb",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_rock-3c-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa Rock 3C",
+  "target": "rockchip/armv8"
+ },
+ "radxa_rock-4c-plus": {
+  "channels": {
+   "beta": {
+    "sha256": "328b8bf0b2c03082200ece989be8b05e73e50c7faf280b165ce6f0d7ad2c569d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_rock-4c-plus-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa ROCK 4C+",
+  "target": "rockchip/armv8"
+ },
+ "radxa_rock-4se": {
+  "channels": {
+   "beta": {
+    "sha256": "8d73667f287b1e6b0ad306d19d2f088ea00d4b6b47a648d249f0214f3a004c9f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_rock-4se-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa ROCK 4SE",
+  "target": "rockchip/armv8"
+ },
+ "radxa_rock-pi-4a": {
+  "channels": {
+   "beta": {
+    "sha256": "b4cc137bcd2c4387fa3e27b9b31db30ea9e3599de59bea2c7b777ed57881f951",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_rock-pi-4a-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa ROCK Pi 4 A",
+  "target": "rockchip/armv8"
+ },
+ "radxa_rock-pi-e": {
+  "channels": {
+   "beta": {
+    "sha256": "5a8691472bf2e0ebe58bb389a12a959188e9315174d3309e891614309f201aef",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_rock-pi-e-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa ROCK Pi E v1.2",
+  "target": "rockchip/armv8"
+ },
+ "radxa_rock-pi-e-v3": {
+  "channels": {
+   "beta": {
+    "sha256": "31cc801ed8d7685ebdffb0d1597aebfdc5556aa7ec0132e854caac5ff9d357be",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_rock-pi-e-v3-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa ROCK Pi E v3.0",
+  "target": "rockchip/armv8"
+ },
+ "radxa_rock-pi-s": {
+  "channels": {
+   "beta": {
+    "sha256": "c0d98a09434b6dee523db9e8a07d5fe928ddb5e03749d5cb08aaacd01aa02457",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_rock-pi-s-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa ROCK Pi S",
+  "target": "rockchip/armv8"
+ },
+ "radxa_zero-3e": {
+  "channels": {
+   "beta": {
+    "sha256": "b53da16efac8008ff3164a1a3ddff565d5cc52eb712e4a8bbd4089f0b146dbbd",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_zero-3e-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa Zero 3E",
+  "target": "rockchip/armv8"
+ },
+ "radxa_zero-3w": {
+  "channels": {
+   "beta": {
+    "sha256": "1c6a3a1454ac72da5eb47e0dbf86e6eb22eec1efe043ea82fcef94cdee325b0e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-radxa_zero-3w-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Radxa Zero 3W",
+  "target": "rockchip/armv8"
  },
  "redmi_ax6": {
   "channels": {
@@ -3502,6 +3862,18 @@
   },
   "name": "Sercomm SHG2500 vfes",
   "target": "bmips/bcm63268"
+ },
+ "sinovoip_bpi-r2-pro": {
+  "channels": {
+   "beta": {
+    "sha256": "7d8f6548648b2efb548068215ac1c0b445cebfb3e1f21fa0edf2f6ffb5c47ee2",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-sinovoip_bpi-r2-pro-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Sinovoip Banana Pi R2 Pro v1.1",
+  "target": "rockchip/armv8"
  },
  "sipeed_lichee-rv-dock": {
   "channels": {
@@ -4450,6 +4822,30 @@
   },
   "name": "xunlong_orangepi-r1",
   "target": "sunxi/cortexa7"
+ },
+ "xunlong_orangepi-r1-plus": {
+  "channels": {
+   "beta": {
+    "sha256": "3172d6dbeb868b5512c83ec4f0dae11d0475b5e753ecb168231a6181faa68e09",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-orangepi-r1-plus-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "xunlong_orangepi-r1-plus",
+  "target": "rockchip/armv8"
+ },
+ "xunlong_orangepi-r1-plus-lts": {
+  "channels": {
+   "beta": {
+    "sha256": "2efa868ccc9ae2420ef705084e3d8b1c1868c62ceaa3bde63bd4eeee1bb50ffa",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-orangepi-r1-plus-lts-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "xunlong_orangepi-r1-plus-lts",
+  "target": "rockchip/armv8"
  },
  "xunlong_orangepi-zero": {
   "channels": {
