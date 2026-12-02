@@ -299,6 +299,18 @@
   "name": "ASUS RT-AX89X B2",
   "target": "qualcommax/ipq807x"
  },
+ "asus_rt-n56u": {
+  "channels": {
+   "beta": {
+    "sha256": "67e54601127075f5b393b4ba7f1e0a98a75f44e095889fe7f472223e9145afd7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-asus_rt-n56u-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "ASUS RT-N56U A1",
+  "target": "ramips/rt3883"
+ },
  "asus_tuf-ax4200": {
   "channels": {
    "beta": {
@@ -442,6 +454,18 @@
   },
   "name": "Sinovoip Banana Pi BPi-R64 v1.0 / v1.1 / v1.2",
   "target": "mediatek/mt7622"
+ },
+ "belkin_f9k1109v1": {
+  "channels": {
+   "beta": {
+    "sha256": "b91667f1a0a26c4f66c07d24434cfa79a95e23bd9e77ed9cfacde739a54304e7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-belkin_f9k1109v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Belkin F9K1109 v1",
+  "target": "ramips/rt3883"
  },
  "buffalo_wsr-2533dhp2": {
   "channels": {
@@ -875,6 +899,18 @@
   "name": "D-Link DAP-2610 A1",
   "target": "ipq40xx/generic"
  },
+ "dlink_dir-645": {
+  "channels": {
+   "beta": {
+    "sha256": "c31dd43930691b49e144e4a1996705ac83ef7854eae5e40f1d7653509a91e312",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-dlink_dir-645-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "D-Link DIR-645 A1",
+  "target": "ramips/rt3883"
+ },
  "dlink_dir-685": {
   "channels": {
    "beta": {
@@ -959,6 +995,18 @@
   "name": "Edge-corE ECW5211",
   "target": "ipq40xx/generic"
  },
+ "edimax_br-6475nd": {
+  "channels": {
+   "beta": {
+    "sha256": "a6dba0b6b4cccc7e953ba450dbcdcd7e9487f8d5faad3b80920d61391b997624",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-edimax_br-6475nd-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Edimax BR-6475nD A",
+  "target": "ramips/rt3883"
+ },
  "edimax_cax1800": {
   "channels": {
    "beta": {
@@ -1018,6 +1066,18 @@
   },
   "name": "EnGenius EAP1300",
   "target": "ipq40xx/generic"
+ },
+ "engenius_esr600h": {
+  "channels": {
+   "beta": {
+    "sha256": "fda3b6182dd528718bfe04dd5bf07d4f3646b9137b7a06138aac73dfcb0641df",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-engenius_esr600h-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "EnGenius ESR600H",
+  "target": "ramips/rt3883"
  },
  "enterasys_ws-ap3710i": {
   "channels": {
@@ -3095,6 +3155,18 @@
   "name": "Ruijie RG-X60 PRO",
   "target": "mediatek/filogic"
  },
+ "samsung_cy-swr1100": {
+  "channels": {
+   "beta": {
+    "sha256": "ac179f9d2af15e5b17bb13761a5564e7811b980aca7aafaeaa67d7cb7f966d2e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-samsung_cy-swr1100-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Samsung CY-SWR1100",
+  "target": "ramips/rt3883"
+ },
  "sercomm_h500-s-lowi": {
   "channels": {
    "beta": {
@@ -3562,6 +3634,30 @@
   },
   "name": "TP-Link TL-XTR8488",
   "target": "mediatek/filogic"
+ },
+ "trendnet_tew-691gr": {
+  "channels": {
+   "beta": {
+    "sha256": "93b881e211909c2f764f4e34b9f21e29d6d42308ff6daf3e048512cd88d046fe",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-trendnet_tew-691gr-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TRENDnet TEW-691GR 1.0R",
+  "target": "ramips/rt3883"
+ },
+ "trendnet_tew-692gr": {
+  "channels": {
+   "beta": {
+    "sha256": "9903898b4603634275876d5bbb39a4764c16eada4e50010b30031947a17be433",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-trendnet_tew-692gr-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TRENDnet TEW-692GR 1.0R",
+  "target": "ramips/rt3883"
  },
  "ubnt_edgerouter": {
   "channels": {
