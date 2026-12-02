@@ -1,4 +1,244 @@
 {
+ "compulab_trimslice": {
+  "channels": {
+   "beta": {
+    "sha256": "aae5a3f39273936002de3bae84f0977e092d76016cf1eae9c5ac17da24d5edd2",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-compulab_trimslice-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "CompuLab TrimSlice",
+  "target": "tegra/generic"
+ },
+ "cznic_turris-omnia": {
+  "channels": {
+   "beta": {
+    "sha256": "bdd87d24a7256d3845663760cdd2e4b71ee25c211f46615d75fc3c1ae08b29b0",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cznic_turris-omnia-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Turris CZ.NIC Omnia CZ11NIC13 / CZ11NIC20 / CZ11NIC23",
+  "target": "mvebu/cortexa9"
+ },
+ "fortinet_fg-30e": {
+  "channels": {
+   "beta": {
+    "sha256": "0974481633501b7f4214d26cd9967edb3d277e95757480055d12133647d8043f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-fortinet_fg-30e-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Fortinet FortiGate 30E",
+  "target": "mvebu/cortexa9"
+ },
+ "fortinet_fg-50e": {
+  "channels": {
+   "beta": {
+    "sha256": "062a1af1fa070b9044fe8e3073aee28d2be2303d13cba5841712b162a7c76ddb",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-fortinet_fg-50e-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Fortinet FortiGate 50E",
+  "target": "mvebu/cortexa9"
+ },
+ "fortinet_fg-51e": {
+  "channels": {
+   "beta": {
+    "sha256": "9404e9704b6e2b57d59f197ba1faa2537228ca6fce067d45038481d921db8fff",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-fortinet_fg-51e-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Fortinet FortiGate 51E",
+  "target": "mvebu/cortexa9"
+ },
+ "fortinet_fg-52e": {
+  "channels": {
+   "beta": {
+    "sha256": "850c5d27dd039d51c3fc7082d7d3d20e5336384fcc92724ad6ac6296c910d537",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-fortinet_fg-52e-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Fortinet FortiGate 52E",
+  "target": "mvebu/cortexa9"
+ },
+ "fortinet_fwf-50e-2r": {
+  "channels": {
+   "beta": {
+    "sha256": "1d010b4d55d7d7236d506cef0c2ceeff64e5901b47eed2bd711dd396af004610",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-fortinet_fwf-50e-2r-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Fortinet FortiWifi 50E-2R",
+  "target": "mvebu/cortexa9"
+ },
+ "fortinet_fwf-51e": {
+  "channels": {
+   "beta": {
+    "sha256": "4b6cdbfbda8b0eae714c6e91750e618bddc391349bccb644b793277ebf433a0a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-fortinet_fwf-51e-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Fortinet FortiWifi 51E",
+  "target": "mvebu/cortexa9"
+ },
+ "globalscale_mirabox": {
+  "channels": {
+   "beta": {
+    "sha256": "6b65cb874dc093b96202013c04fb37abb59c237582b4f3362ba3e7667c2ad001",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-globalscale_mirabox-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Globalscale Mirabox",
+  "target": "mvebu/cortexa9"
+ },
+ "iij_sa-w2": {
+  "channels": {
+   "beta": {
+    "sha256": "457b4a6c7e0d8de8108ee00e63357610fcd7d7ade5b0ff55dcf8c074c41b5af6",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-iij_sa-w2-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "IIJ SA-W2",
+  "target": "mvebu/cortexa9"
+ },
+ "linksys_wrt1200ac": {
+  "channels": {
+   "beta": {
+    "sha256": "7946e8320d37a861bbbbba4769b8dbbd996e1835046a90e20baaedd21eef41fe",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_wrt1200ac-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys WRT1200AC v1 (caiman) / v2 (caiman)",
+  "target": "mvebu/cortexa9"
+ },
+ "linksys_wrt1900ac-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "25c8a0154575617076ff8fb54775e6c9235c31d06087b35ffd5bb51c99bcabd9",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_wrt1900ac-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys WRT1900AC v1 (mamba)",
+  "target": "mvebu/cortexa9"
+ },
+ "linksys_wrt1900ac-v2": {
+  "channels": {
+   "beta": {
+    "sha256": "a1568fa613227585cabf2ac13f2092c2d8143440fc5bb5bf5cf0c9b99190db95",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_wrt1900ac-v2-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys WRT1900AC v2 (cobra)",
+  "target": "mvebu/cortexa9"
+ },
+ "linksys_wrt1900acs": {
+  "channels": {
+   "beta": {
+    "sha256": "b0b8503dca04c725139bb08ba5e259db3e368bd5a434b5db6ef93adcb63b0ad7",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_wrt1900acs-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys WRT1900ACS v1 (shelby) / v2 (shelby)",
+  "target": "mvebu/cortexa9"
+ },
+ "linksys_wrt3200acm": {
+  "channels": {
+   "beta": {
+    "sha256": "9a3144440a7f913a2b6d2820f32d4871bd93cfb2d5d3bf65ac6ac6231167d1b3",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_wrt3200acm-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys WRT3200ACM v1 (rango)",
+  "target": "mvebu/cortexa9"
+ },
+ "linksys_wrt32x": {
+  "channels": {
+   "beta": {
+    "sha256": "ebec7255e0454c8348f291a848f7cea4557d598dfbd61a0b5a443264c2e223a0",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksys_wrt32x-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksys WRT32X v1 (venom)",
+  "target": "mvebu/cortexa9"
+ },
+ "marvell_a370-db": {
+  "channels": {
+   "beta": {
+    "sha256": "ceae187bbe328c1aef60dda1498a60320352f0c1ca18df4cb8c56e4bec0376f8",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-marvell_a370-db-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Marvell Armada A370 DB",
+  "target": "mvebu/cortexa9"
+ },
+ "marvell_a370-rd": {
+  "channels": {
+   "beta": {
+    "sha256": "06bf4d56d8e1413ee1e58c30d35850458cd9302a62404ed554cf4b5b8275a988",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-marvell_a370-rd-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Marvell RD-A370-A1",
+  "target": "mvebu/cortexa9"
+ },
+ "marvell_a385-db-ap": {
+  "channels": {
+   "beta": {
+    "sha256": "ba753daefd03e053f9406ac0d6641cef7da76bac869f42e07ca3e973fc345d7d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-marvell_a385-db-ap-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Marvell Armada A385 DB AP",
+  "target": "mvebu/cortexa9"
+ },
+ "marvell_axp-db": {
+  "channels": {
+   "beta": {
+    "sha256": "b5b394001e92dc690f57bee8f273166186526ecfb9faa91a7d1e708084c3f844",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-marvell_axp-db-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Marvell Marvell Armada XP Evaluation Board DB-78460-BP",
+  "target": "mvebu/cortexa9"
+ },
  "meraki_mr26": {
   "channels": {
    "beta": {
@@ -34,6 +274,30 @@
   },
   "name": "Meraki MX65",
   "target": "bcm53xx/generic"
+ },
+ "solidrun_clearfog-base-a1": {
+  "channels": {
+   "beta": {
+    "sha256": "6031e7165580a42a5ed481c1e64ad9253ea4fa3582c78c3bfd2ace4eee7660b4",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-solidrun_clearfog-base-a1-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SolidRun ClearFog Base",
+  "target": "mvebu/cortexa9"
+ },
+ "solidrun_clearfog-pro-a1": {
+  "channels": {
+   "beta": {
+    "sha256": "c6d3695a9d5432544d7843a38d5da3125301c3a1987a244b01592f489b6401ba",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-solidrun_clearfog-pro-a1-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "SolidRun ClearFog Pro v2.1",
+  "target": "mvebu/cortexa9"
  },
  "x86-64": {
   "channels": {
