@@ -359,6 +359,18 @@
   "name": "AVM FRITZ!Box 7520",
   "target": "ipq40xx/generic"
  },
+ "avnet_zynq-zed": {
+  "channels": {
+   "beta": {
+    "sha256": "ad96411dbe7efb128ba4fd58297a09a04400cada1836402f3e4938d257092a6b",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-avnet_zynq-zed-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Avnet ZedBoard",
+  "target": "zynq/generic"
+ },
  "bananapi_bpi-r2": {
   "channels": {
    "beta": {
@@ -802,6 +814,30 @@
   },
   "name": "Turris CZ.NIC Omnia CZ11NIC13 / CZ11NIC20 / CZ11NIC23",
   "target": "mvebu/cortexa9"
+ },
+ "digilent_zynq-zybo": {
+  "channels": {
+   "beta": {
+    "sha256": "6bbc73b5996ed01ed8d0cd3d2acdfd4449578cd5e3658a833d18327fcfbbc545",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-digilent_zynq-zybo-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Digilent Zybo",
+  "target": "zynq/generic"
+ },
+ "digilent_zynq-zybo-z7": {
+  "channels": {
+   "beta": {
+    "sha256": "3f3d4ed8bd1332419335819f30d4c4b635dcfaed5947f0c7c0103af781f09841",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-digilent_zynq-zybo-z7-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Digilent Zybo Z7-10",
+  "target": "zynq/generic"
  },
  "dlink_aquila-pro-ai-m30-a1": {
   "channels": {
@@ -3371,6 +3407,18 @@
   "name": "Texas Instruments PandaBoard",
   "target": "omap/generic"
  },
+ "toradex_apalis": {
+  "channels": {
+   "beta": {
+    "sha256": "8ac2b8d6d1143af4864574c4ae1478b3ee6426eb4492ab848d37ad289df75639",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-toradex_apalis-1.2.8-beta+c6ab7d0-squashfs.sysupgrade.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Toradex Apalis iMX6 Dual 1GB",
+  "target": "imx/cortexa9"
+ },
  "totolink_a8000ru": {
   "channels": {
    "beta": {
@@ -3826,6 +3874,18 @@
   },
   "name": "Xiaomi AX3200",
   "target": "mediatek/mt7622"
+ },
+ "xlnx_zynq-zc702": {
+  "channels": {
+   "beta": {
+    "sha256": "cdd2492c77d88dfa932d74127df4c5f9552be51409ec8fa6450eb0604d814138",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-xlnx_zynq-zc702-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "XILINX ZC702",
+  "target": "zynq/generic"
  },
  "xunlong_orangepi-2": {
   "channels": {
