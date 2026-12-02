@@ -239,6 +239,18 @@
   "name": "CompuLab TrimSlice",
   "target": "tegra/generic"
  },
+ "cubietech_a10-cubieboard": {
+  "channels": {
+   "beta": {
+    "sha256": "2fd96c841bc9d8bfcc1d0c1ac974f333b736bbef7688efbb54185606545c8931",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cubietech_a10-cubieboard-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Cubitech CubieBoard1",
+  "target": "sunxi/cortexa8"
+ },
  "cubietech_cubieboard2": {
   "channels": {
    "beta": {
@@ -611,6 +623,18 @@
   "name": "Google Wifi NLS-1304-25",
   "target": "ipq40xx/chromium"
  },
+ "haoyu_a10-marsboard": {
+  "channels": {
+   "beta": {
+    "sha256": "e887931fa12c6765c7a9561ce5877b22e882053a040773cc2044854554016a2d",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-haoyu_a10-marsboard-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "HAOYU MarsBoard A10",
+  "target": "sunxi/cortexa8"
+ },
  "iei_puzzle-m901": {
   "channels": {
    "beta": {
@@ -706,6 +730,18 @@
   },
   "name": "Lemaker Banana Pro",
   "target": "sunxi/cortexa7"
+ },
+ "linksprite_a10-pcduino": {
+  "channels": {
+   "beta": {
+    "sha256": "ce48c35010f52bca7373da6f0f16ddc0774c58fc06f814c944fa8e121120d782",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-linksprite_a10-pcduino-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Linksprite pcDuino2",
+  "target": "sunxi/cortexa8"
  },
  "linksprite_pcduino3": {
   "channels": {
@@ -1271,6 +1307,42 @@
   "name": "NETGEAR WAC510",
   "target": "ipq40xx/generic"
  },
+ "olimex_a10-olinuxino-lime": {
+  "channels": {
+   "beta": {
+    "sha256": "bccd43b977ff2c5ce2671f86f6d5106a6c56961ab93bbf64c6b729e98e7a5e3c",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-olimex_a10-olinuxino-lime-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Olimex A10-OLinuXino-LIME",
+  "target": "sunxi/cortexa8"
+ },
+ "olimex_a13-olimex-som": {
+  "channels": {
+   "beta": {
+    "sha256": "d55e42b24c73112e2fa65249950693d67130fa14ceb79cdcd30251ba97db3a13",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-olimex_a13-olimex-som-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Olimex A13-SOM-512",
+  "target": "sunxi/cortexa8"
+ },
+ "olimex_a13-olinuxino": {
+  "channels": {
+   "beta": {
+    "sha256": "ddeec0be65fd4b21765bb413a1eaffdc6063cb14760a3a66eb0cb3028bec5da3",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-olimex_a13-olinuxino-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Olimex A13-OLinuXino-WIFI",
+  "target": "sunxi/cortexa8"
+ },
  "olimex_a20-olinuxino-lime": {
   "channels": {
    "beta": {
@@ -1570,6 +1642,54 @@
   },
   "name": "Teltonika RUTX50",
   "target": "ipq40xx/generic"
+ },
+ "ti_am335x-bone-black": {
+  "channels": {
+   "beta": {
+    "sha256": "7a6e1538b689fd7d3f2da5d938646bc1f0d73b9f61902d1e1001d7846e476a0e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ti_am335x-bone-black-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Texas Instruments BeagleBone Black",
+  "target": "omap/generic"
+ },
+ "ti_am335x-evm": {
+  "channels": {
+   "beta": {
+    "sha256": "028513090dc10f46a819fa225157c23940fdbe5f2aba07b560e7a32f2132ad84",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ti_am335x-evm-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Evaluation boards / unbranded boards AM335x evaluation module",
+  "target": "omap/generic"
+ },
+ "ti_omap3-beagle": {
+  "channels": {
+   "beta": {
+    "sha256": "3073b5c8e1fe48b6a6a97279d03b4e3a86ab59f6641c5b76a645f666f1b34d7f",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ti_omap3-beagle-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Texas Instruments BeagleBoard",
+  "target": "omap/generic"
+ },
+ "ti_omap4-panda": {
+  "channels": {
+   "beta": {
+    "sha256": "cf0c784a90d152287d31c5150c29fee80d5f483415f6ede70f611c9671900247",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ti_omap4-panda-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Texas Instruments PandaBoard",
+  "target": "omap/generic"
  },
  "ubnt_edgerouter": {
   "channels": {
