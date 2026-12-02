@@ -35,6 +35,30 @@
   "name": "8devices Jalapeno",
   "target": "ipq40xx/generic"
  },
+ "aerohive_br200-wp": {
+  "channels": {
+   "beta": {
+    "sha256": "4cc5fae46e34871c14a6c99b070ab143b0593e4ee147a40c5638675748c443a0",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-aerohive_br200-wp-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Aerohive BR200-WP",
+  "target": "mpc85xx/p1010"
+ },
+ "aerohive_hiveap-330": {
+  "channels": {
+   "beta": {
+    "sha256": "a9aa573f96f9167600e3388b5ce528f13c35e4d48bc0b37d953a2b4cb0a584f1",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-aerohive_hiveap-330-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Aerohive HiveAP-330",
+  "target": "mpc85xx/p1020"
+ },
  "alfa-network_ap120c-ac": {
   "channels": {
    "beta": {
@@ -347,6 +371,42 @@
   "name": "EnGenius EAP1300",
   "target": "ipq40xx/generic"
  },
+ "enterasys_ws-ap3710i": {
+  "channels": {
+   "beta": {
+    "sha256": "15715c22a353332a71591349ad7361ce8c26dde1d150ab37b35fdbe6d5698019",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-enterasys_ws-ap3710i-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Enterasys WS-AP3710i",
+  "target": "mpc85xx/p1020"
+ },
+ "enterasys_ws-ap3715i": {
+  "channels": {
+   "beta": {
+    "sha256": "ff7aa755a4e480f88ea428d6f513cc0aba016a7d68452f52c50bb35951943522",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-enterasys_ws-ap3715i-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Enterasys WS-AP3715i",
+  "target": "mpc85xx/p1010"
+ },
+ "extreme-networks_ws-ap3825i": {
+  "channels": {
+   "beta": {
+    "sha256": "9a7410c8b9586007f1fedb401a2c3b0d149d030591987c12c1d6e63cfee07928",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-extreme-networks_ws-ap3825i-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Extreme Networks WS-AP3825i",
+  "target": "mpc85xx/p1020"
+ },
  "extreme-networks_ws-ap3915i": {
   "channels": {
    "beta": {
@@ -454,6 +514,18 @@
   },
   "name": "Fortinet FortiWifi 51E",
   "target": "mvebu/cortexa9"
+ },
+ "freescale_p2020rdb": {
+  "channels": {
+   "beta": {
+    "sha256": "efc070746e9223215de423923dddd73d16c87e3f8ed06e024b8d7821d42ec796",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-freescale_p2020rdb-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Evaluation boards / unbranded boards P2020RDB",
+  "target": "mpc85xx/p2020"
  },
  "friendlyarm_nanopi-m1-plus": {
   "channels": {
@@ -634,6 +706,18 @@
   },
   "name": "HAOYU MarsBoard A10",
   "target": "sunxi/cortexa8"
+ },
+ "hpe_msm460": {
+  "channels": {
+   "beta": {
+    "sha256": "3832373e450db6b28696866f25fafbaba3fcdbba49dd47ded52a862be24cca14",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-hpe_msm460-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "HPE 560 J9845A / J9846A / J9847A / J9848A",
+  "target": "mpc85xx/p1020"
  },
  "iei_puzzle-m901": {
   "channels": {
@@ -1307,6 +1391,18 @@
   "name": "NETGEAR WAC510",
   "target": "ipq40xx/generic"
  },
+ "ocedo_panda": {
+  "channels": {
+   "beta": {
+    "sha256": "5d6c8e8669f0f6a0008410b395678c7e2c08fbc4251cedcc9c7e0bbfb9989079",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ocedo_panda-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Ocedo Panda",
+  "target": "mpc85xx/p1020"
+ },
  "olimex_a10-olinuxino-lime": {
   "channels": {
    "beta": {
@@ -1607,6 +1703,18 @@
   "name": "Sony AI Home Gateway (NCP-HG100)",
   "target": "ipq40xx/generic"
  },
+ "sophos_red-15w-rev1": {
+  "channels": {
+   "beta": {
+    "sha256": "917263c5f898eda59ab3b1d5810a8445cbf7ef0dd3df36b66494fa01ef70c45b",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-sophos_red-15w-rev1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Sophos RED 15w Rev 1",
+  "target": "mpc85xx/p1010"
+ },
  "stm32mp135f-dk": {
   "channels": {
    "beta": {
@@ -1690,6 +1798,18 @@
   },
   "name": "Texas Instruments PandaBoard",
   "target": "omap/generic"
+ },
+ "tplink_tl-wdr4900-v1": {
+  "channels": {
+   "beta": {
+    "sha256": "1ce96e285360fd214658129e771e9c7f16161f09813692dd5b8c70c324c8798e",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-tplink_tl-wdr4900-v1-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "TP-Link TL-WDR4900 v1.0 / v1.3",
+  "target": "mpc85xx/p1010"
  },
  "ubnt_edgerouter": {
   "channels": {
@@ -1786,6 +1906,18 @@
   },
   "name": "Wallys DR40X9",
   "target": "ipq40xx/generic"
+ },
+ "watchguard_firebox-t10": {
+  "channels": {
+   "beta": {
+    "sha256": "a0279c860fe9845dec156706eb271bcaf32a3e0e5afad4dcd3d439abd4b5e02a",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-watchguard_firebox-t10-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "WatchGuard Firebox T10-W (DS3AE3)",
+  "target": "mpc85xx/p1010"
  },
  "widora_mangopi-mq-pro": {
   "channels": {
