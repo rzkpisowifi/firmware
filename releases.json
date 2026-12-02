@@ -227,6 +227,18 @@
   "name": "D-Link DAP-2610 A1",
   "target": "ipq40xx/generic"
  },
+ "dlink_dir-685": {
+  "channels": {
+   "beta": {
+    "sha256": "0d8f8cd0b131d46c04afeec400a0fd5f9a8ad41931e69266ecb2e19b782ce6a6",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-dlink_dir-685-1.2.8-beta+c6ab7d0.bin",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "D-Link DIR-685",
+  "target": "gemini/generic"
+ },
  "edgecore_ecw5211": {
   "channels": {
    "beta": {
