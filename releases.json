@@ -1247,6 +1247,18 @@
   "name": "Qxwlan E2600AC C2",
   "target": "ipq40xx/generic"
  },
+ "rpi": {
+  "channels": {
+   "beta": {
+    "sha256": "866d0a62576f739f648b8a997678f17fbf1c3c42b39bf6f0628df9a70ad70abe",
+    "sums": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums",
+    "url": "https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-rpi-1.2.8-beta+c6ab7d0.img.gz",
+    "version": "1.2.8-beta+c6ab7d0"
+   }
+  },
+  "name": "Raspberry Pi Foundation Raspberry Pi B",
+  "target": "bcm27xx/bcm2708"
+ },
  "rpi-2": {
   "channels": {
    "beta": {
