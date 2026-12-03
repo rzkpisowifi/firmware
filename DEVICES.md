@@ -8,7 +8,7 @@ Every device with an RZK Piso WiFi firmware image. Download the image and the
 
 | Device | OpenWrt target | Stable | Beta |
 | --- | --- | --- | --- |
-| [Ruijie RG-EW1200G Pro v1.1](ruijie_rg-ew1200g-pro-v1.1/) | `ramips/mt7621` | [Download](ruijie_rg-ew1200g-pro-v1.1/stable/rzk-ew1200g-pro-1.2.3.1796095942-stable+4a55aab.bin) · [sha256](ruijie_rg-ew1200g-pro-v1.1/stable/sha256sums) | [Download](ruijie_rg-ew1200g-pro-v1.1/beta/rzk-ew1200g-pro-1.2.10-beta+7f55049.bin) · [sha256](ruijie_rg-ew1200g-pro-v1.1/beta/sha256sums) |
+| [Ruijie RG-EW1200G Pro v1.1](ruijie_rg-ew1200g-pro-v1.1/) | `ramips/mt7621` | [Download](ruijie_rg-ew1200g-pro-v1.1/stable/rzk-ew1200g-pro-1.2.3.1796095942-stable+4a55aab.bin) · [sha256](ruijie_rg-ew1200g-pro-v1.1/stable/sha256sums) | [Download](ruijie_rg-ew1200g-pro-v1.1/beta/rzk-ew1200g-pro-1.2.11-beta+cd3a718.bin) · [sha256](ruijie_rg-ew1200g-pro-v1.1/beta/sha256sums) |
 
 ## Experimental
 
