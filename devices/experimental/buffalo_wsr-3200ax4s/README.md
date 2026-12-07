@@ -1,0 +1,18 @@
+# Buffalo WSR-3200AX4S
+
+- **OpenWrt target:** `mediatek/mt7622`
+- **Status:** testing
+
+## Flashing
+
+Check the exact hardware revision in the [OpenWrt Firmware Selector](https://firmware-selector.openwrt.org/?version=24.10.8&target=mediatek%2Fmt7622&id=buffalo_wsr-3200ax4s).
+
+We have not verified a first-install procedure for this model. Do not flash the download below from stock firmware. Read the device's OpenWrt installation instructions first.
+
+## Release downloads
+
+<!-- release-downloads -->
+| Channel | Portal version | Image | Checksums | SHA-256 |
+| --- | --- | --- | --- | --- |
+| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-buffalo_wsr-3200ax4s-1.2.8-beta%2Bc6ab7d0.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `d8203d8aea8dfce606395a274640fcadce18fa135e28ffdb8a442a2ff78fcee0` |
+<!-- /release-downloads -->

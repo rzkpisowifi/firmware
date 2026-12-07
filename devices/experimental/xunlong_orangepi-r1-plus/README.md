@@ -1,0 +1,25 @@
+# Orange Pi R1 Plus
+
+- **OpenWrt target:** `rockchip/armv8`
+- **ImageBuilder profile:** `xunlong_orangepi-r1-plus`
+- **OpenWrt version:** 24.10.8
+- **Image type:** SquashFS sysupgrade image (`.img.gz`).
+- **Status:** testing. Published on the Beta channel only until it is confirmed on real hardware.
+
+## Upgrade from OpenWrt
+
+Use `rzk-orangepi-r1-plus-*.img.gz` only on the exact model named above. The upstream profile lists a sysupgrade image for this model.
+
+1. Back up the current configuration. Download the image and its checksum file from the same release.
+2. Run `sha256sum -c --ignore-missing sha256sums` in the download directory and check that the downloaded image reports `OK`.
+3. Follow the [OpenWrt upgrade guide](https://openwrt.org/docs/guide-user/installation/generic.sysupgrade) and select `rzk-orangepi-r1-plus-*.img.gz` in LuCI. Stop if the compatibility check rejects it. Do not force the upgrade.
+
+The [OpenWrt device page](https://openwrt.org/toh/xunlong/orange_pi_r1_plus) has no complete first-install procedure. This guide covers upgrades only. See the [OpenWrt 24.10.8 profile and image list](https://downloads.openwrt.org/releases/24.10.8/targets/rockchip/armv8/profiles.json) for the profile and image type.
+
+## Release downloads
+
+<!-- release-downloads -->
+| Channel | Portal version | Image | Checksums | SHA-256 |
+| --- | --- | --- | --- | --- |
+| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-orangepi-r1-plus-1.2.8-beta%2Bc6ab7d0.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `3172d6dbeb868b5512c83ec4f0dae11d0475b5e753ecb168231a6181faa68e09` |
+<!-- /release-downloads -->

@@ -1,0 +1,18 @@
+# Ocedo Raccoon
+
+- **OpenWrt target:** `ath79/generic`
+- **Status:** testing
+
+## Flashing
+
+Check the exact hardware revision in the [OpenWrt Firmware Selector](https://firmware-selector.openwrt.org/?version=24.10.8&target=ath79%2Fgeneric&id=ocedo_raccoon).
+
+We have not verified a first-install procedure for this model. Do not flash the download below from stock firmware. Read the device's OpenWrt installation instructions first.
+
+## Release downloads
+
+<!-- release-downloads -->
+| Channel | Portal version | Image | Checksums | SHA-256 |
+| --- | --- | --- | --- | --- |
+| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ocedo_raccoon-1.2.8-beta%2Bc6ab7d0.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `99327dd50edf497b867e7047e088926edb1e73d8e278c35e3d51d1173c81234e` |
+<!-- /release-downloads -->
