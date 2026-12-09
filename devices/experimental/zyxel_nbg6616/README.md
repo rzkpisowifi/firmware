@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-zyxel_nbg6616-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `cc244c9d658007c16623f74d65c5215b827a33f21f99018a6bca54d0e2be927b` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-zyxel_nbg6616-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `79329a28243be8c4bd18172af3672f7d0604b9e6ebea21b20fe08dc5a1217482` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-zyxel_nbg6616-1.2.17-beta-squashfs-factory.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `624b658b5c9bba03af008ea7f0ffde9b8c68858d3727053c2f042191c0e86691` |
 <!-- /release-downloads -->

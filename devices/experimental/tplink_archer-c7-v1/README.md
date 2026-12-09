@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-tplink_archer-c7-v1-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `cbd0a91aa8de6dd592e57853e901f663b3d7e5ce3e02ff182b81455445553b29` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-tplink_archer-c7-v1-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `283570e031708782a3beb79632b4557db5c79a174bc75c4574149591315839d9` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-tplink_archer-c7-v1-1.2.17-beta-squashfs-factory.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `70d875f711ba042899cc2e574f0c94f874c43be45c6995ff1c46f19b0352fdc1` |
 <!-- /release-downloads -->

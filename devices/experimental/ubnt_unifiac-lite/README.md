@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-ubnt_unifiac-lite-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `3aacef85d602771b1be04b536501eb59b08eac7329f09ae0f254e080771fc622` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-ubnt_unifiac-lite-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `2958a2264b2d9af3945d6c65bffcc3e44e5e835b1e9634166118ccb97d0db249` |
 <!-- /release-downloads -->

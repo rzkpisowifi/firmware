@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-tplink_eap225-outdoor-v3-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `5c6c2be62fcdc72f64984e0de320da7cf671ec4f3a4498bae5c8cc06cf9cb301` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-tplink_eap225-outdoor-v3-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `e4fced4982ed73002eb2b54c0b4f3dfef8aa92b4abc10d160603dd538a923e60` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-tplink_eap225-outdoor-v3-1.2.17-beta-squashfs-factory.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `9c7fe23db1f3d624278218f4d517a0b40eca7b26df7b0cabad539ad9d3602072` |
 <!-- /release-downloads -->

@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-dlink_dap-2695-a1-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `211e65e96aa8a1d459b8326b9eeaa2e1272a62a6377cd8d95e020b949d51469b` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-dlink_dap-2695-a1-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `721862865640ab833e7ebec8cb686d5b4e87cf928dd635a1efe1d68636efbf70` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-dlink_dap-2695-a1-1.2.17-beta-squashfs-factory.img) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `73f2e6ca1828da53763822dcf861be7395b6491cb6c9a65791cdee5f1e15f35b` |
 <!-- /release-downloads -->
