@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-bananapi_bpi-r2-1.2.8-beta%2Bc6ab7d0-squashfs-sysupgrade.itb) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `a562d5ccf46622d057535e36ddff0103172a5cce8bcdc8698134464181c4987b` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a7_neon-vfpv4/rzk-bananapi_bpi-r2-1.2.17-beta-squashfs-sysupgrade.itb) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a7_neon-vfpv4/sha256sums) | `4d4dac6aef8119ada58067ceacfdaed3c777dbe6cdda10f00403b449fd245470` |
 <!-- /release-downloads -->
