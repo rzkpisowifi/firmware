@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a8_vfpv3/rzk-ti_omap4-panda-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a8_vfpv3/sha256sums) | `c072255336c1393585f0e2d9b0105529100323e530b5f3272e89d9e333088b5a` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a8_vfpv3/rzk-ti_omap4-panda-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a8_vfpv3/sha256sums) | `e6a1a249bfa87f5a33eb137c8716aefa1e1e9de60f73c5235d7c98b74aca36d0` |
 <!-- /release-downloads -->

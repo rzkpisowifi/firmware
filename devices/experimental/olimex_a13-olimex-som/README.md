@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a8_vfpv3/rzk-olimex_a13-olimex-som-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a8_vfpv3/sha256sums) | `3c0cf653b2f0cfab779bd77a80b35facff117b5e523f7978e2324f05d4fc7ec4` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a8_vfpv3/rzk-olimex_a13-olimex-som-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a8_vfpv3/sha256sums) | `cc8ac6d8786a3bfd02b5914281aeb2683da6eb53270fdb779e2f55bd78e5d4d3` |
 <!-- /release-downloads -->
