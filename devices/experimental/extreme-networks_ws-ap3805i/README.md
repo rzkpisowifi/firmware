@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-extreme-networks_ws-ap3805i-1.2.8-beta%2Bc6ab7d0.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `b2fa7abefcf695f06e3f1ca3ab7cd7f5151037fd1b083e14423cf8c307966762` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-extreme-networks_ws-ap3805i-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `27c6d20c4e2ffd58df7f402b06f8a5ddac8718b96718b99bfe5e11f34b358457` |
 <!-- /release-downloads -->

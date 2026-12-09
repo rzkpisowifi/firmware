@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-joyit_jt-or750i-1.2.8-beta%2Bc6ab7d0.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `79812ab57edf828397bd7cdf71898aaef003c003ca2c680d12c0c01605ab9e59` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-joyit_jt-or750i-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `5f45c234f1934800d18f6f11987bca5e1d6ce8fd60278d7f90a5c955c5796115` |
 <!-- /release-downloads -->

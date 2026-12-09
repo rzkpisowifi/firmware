@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-zyxel_nbg6716-1.2.8-beta%2Bc6ab7d0-squashfs-sysupgrade.tar) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `a0287fc0c7d5cad8d52c23c4276ccca2c29f7ffd1f4d0f3d7009a48383439b8d` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-zyxel_nbg6716-1.2.17-beta-squashfs-sysupgrade.tar) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `62e625f7e4b12f961e61d659287a621fe838429659d740a773fa7a931e927efa` |
 <!-- /release-downloads -->

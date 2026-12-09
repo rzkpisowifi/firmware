@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-8dev_rambutan-1.2.8-beta%2Bc6ab7d0-squashfs-sysupgrade.tar) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `40a01aceb97704c9bbf8965ac45c1b8cd23787342c0506688dff932c46092fa5` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/rzk-8dev_rambutan-1.2.17-beta-squashfs-sysupgrade.tar) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_24kc/sha256sums) | `4eb67e538966a9cfe4fb49206ce19beaee114bb75eb2ea7c3d8ff9f58d43fcf9` |
 <!-- /release-downloads -->
