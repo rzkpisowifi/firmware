@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/rzk-fortinet_fwf-50e-2r-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/sha256sums) | `d3f30392a7fa1a7693c9ac76a9c9302330cb111a8cbcefe670b0f061da88ba0a` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/rzk-fortinet_fwf-50e-2r-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/sha256sums) | `323d44010394a1777c6de5e91b7ea37768f0ede85f835595ce1dd8b34e477e43` |
 <!-- /release-downloads -->

@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/rzk-linksys_wrt1900acs-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/sha256sums) | `c1e827a5bff8f3559cac1dc4e5b1c905e75f7760cf87c930f279c594df45b117` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/rzk-linksys_wrt1900acs-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/sha256sums) | `6f75a2ab982d86a8b3ce15a290930d2140c3674a0d0a68d883c28502f95e2c7e` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/rzk-linksys_wrt1900acs-1.2.17-beta-squashfs-factory.img) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/sha256sums) | `354e762ab141491209a905b0e756d62ff52d5d8f6ad43cf48edde518422d21e7` |
 <!-- /release-downloads -->
