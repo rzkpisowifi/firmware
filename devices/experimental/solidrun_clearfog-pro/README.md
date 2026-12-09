@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a72/rzk-solidrun_clearfog-pro-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a72/sha256sums) | `e8e8b59870191d085b5e8fe83c3a52fa0b0eff200d61cb10a46f9b942611d2de` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a72/rzk-solidrun_clearfog-pro-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a72/sha256sums) | `9125f4024ad4e20b5d21084e92901ea84fa8f53bb90e4f7ee8be7eb875d1960a` |
 <!-- /release-downloads -->

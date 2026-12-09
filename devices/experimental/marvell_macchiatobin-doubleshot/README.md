@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a72/rzk-marvell_macchiatobin-doubleshot-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a72/sha256sums) | `eed2a37185604d5c8d3e16f762e82e27039d134b36b314bb1b0807ea2d988402` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a72/rzk-marvell_macchiatobin-doubleshot-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a72/sha256sums) | `7e5e4d01555275afc8581797be2519b2dd8cd3eae752a55453d2b7d3eaef9ce1` |
 <!-- /release-downloads -->
