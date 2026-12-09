@@ -7,7 +7,7 @@ Choose the image for your exact device model and hardware revision. GitHub Relea
 <!-- devices -->
 | Device | OpenWrt target | Stable | Beta |
 | --- | --- | --- | --- |
-| [Ruijie RG-EW1200G Pro v1.1](devices/main/ruijie_rg-ew1200g-pro-v1.1/) | `ramips/mt7621` | — | [Download](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/rzk-ew1200g-pro-1.2.17-beta.bin) · [sha256](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/sha256sums) |
+| [Ruijie RG-EW1200G Pro v1.1](devices/main/ruijie_rg-ew1200g-pro-v1.1/) | `ramips/mt7621` | — | [Sysupgrade](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/rzk-ew1200g-pro-1.2.17-beta.bin) · [Initramfs](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/rzk-ew1200g-pro-1.2.17-beta-initramfs-kernel.bin) · [sha256](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/sha256sums) |
 
 1033 more devices are experimental; see [DEVICES.md](DEVICES.md).
 <!-- /devices -->
