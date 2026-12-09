@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-fortinet_fg-51e-1.2.8-beta%2Bc6ab7d0.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `9404e9704b6e2b57d59f197ba1faa2537228ca6fce067d45038481d921db8fff` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/rzk-fortinet_fg-51e-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_vfpv3-d16/sha256sums) | `cb9113f95747a5b242481b4ce285f13559381097b9b7f242984b423d104378fe` |
 <!-- /release-downloads -->
