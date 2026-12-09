@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-iptime_a3002mesh-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `c5d6ae54ef58f99ae335e528a9f92e042bdf3d5a8168a4fccbd36699fc213c7f` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-iptime_a3002mesh-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `ab501631318f433b3353bcbde083757190266a1542c90072f55fb6cf20880f94` |
 <!-- /release-downloads -->

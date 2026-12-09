@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-tozed_zlt-s12-pro-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `2868e5d44326836eb5532d6707e2c1cc2fdf7159e55c9b12a9a1b9ab0756f20b` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-tozed_zlt-s12-pro-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `9c7d0e613bc790328080de264367dc3759f2a34ddae7c7d0420b654763e928c5` |
 <!-- /release-downloads -->

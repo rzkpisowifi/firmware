@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-onion_omega2p-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `35b8ce3582060072b9f5bfe8fea36967b0ef45d7a5d7fcb914385fe56567dfab` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-onion_omega2p-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `d660fa824d45297b50159d9d1b57901d1b7c676d35d1679d0dfb4af6d521f9d6` |
 <!-- /release-downloads -->

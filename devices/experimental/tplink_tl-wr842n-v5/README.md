@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-tplink_tl-wr842n-v5-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `f65eaaec88052dd755769edd39b3cec50d42585e3930cc7e3565214ffe67e615` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-tplink_tl-wr842n-v5-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `a250c0c67e9b9b3adfbed65b09e6b7bdddbb659dc369b130b43d1524111fbce3` |
 <!-- /release-downloads -->

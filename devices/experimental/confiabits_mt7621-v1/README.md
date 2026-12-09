@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-confiabits_mt7621-v1-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `41830f6182e813b8d8f0aa54402867d79541d445965d515833e6466e8591609d` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-confiabits_mt7621-v1-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `b415cc9633cc4b201d797b086c371b46f689d16c43ea54d31b82d7ba2aeadc73` |
 <!-- /release-downloads -->

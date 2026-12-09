@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-dna_valokuitu-plus-ex400-1.2.17-beta-sysupgrade.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `71857265a56f90208e3ebb692d40d76f36fb09bbdebdcef47370345c82768ccd` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/rzk-dna_valokuitu-plus-ex400-1.2.17-beta-sysupgrade.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_24kc/sha256sums) | `5a37a9d19ec6bc4df7201dc860d47bfa41dbc25184a201ad8fafd7ab474303af` |
 <!-- /release-downloads -->
