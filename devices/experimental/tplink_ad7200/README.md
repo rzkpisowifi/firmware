@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a15_neon-vfpv4/rzk-tplink_ad7200-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a15_neon-vfpv4/sha256sums) | `44fc6224ef392bd0d25ee670f3f2f36ad3d88318846096bc1b78c949c0698426` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a15_neon-vfpv4/rzk-tplink_ad7200-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a15_neon-vfpv4/sha256sums) | `a092f87fa2623ee4f0039b58a17155203a6f5ea64a47f591384cd1b6793e69ad` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a15_neon-vfpv4/rzk-tplink_ad7200-1.2.17-beta-squashfs-factory.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a15_neon-vfpv4/sha256sums) | `e0d8b6b1bf440ce3dea11fcabcec96a607930e5fcbddad943eb259b4a22f8560` |
 <!-- /release-downloads -->

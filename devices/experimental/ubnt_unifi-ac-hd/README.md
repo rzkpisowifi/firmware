@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a15_neon-vfpv4/rzk-ubnt_unifi-ac-hd-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a15_neon-vfpv4/sha256sums) | `c72e97eda13b06a4a46213b11022b0fccd81c7b5270f14848f6f211e9eeba348` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a15_neon-vfpv4/rzk-ubnt_unifi-ac-hd-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a15_neon-vfpv4/sha256sums) | `3ae8f6a526b3fea8891064f9f98c4df604dada07a3578990c8f5b334881d3556` |
 <!-- /release-downloads -->
