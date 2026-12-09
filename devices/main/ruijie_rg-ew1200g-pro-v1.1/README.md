@@ -4,22 +4,27 @@
 - **OpenWrt target:** `ramips/mt7621`
 - **ImageBuilder profile:** `ruijie_rg-ew1200g-pro-v1.1`
 - **OpenWrt version:** 24.10.8
-- **Image type:** SquashFS sysupgrade only. No factory image is provided.
-
-## Upgrade from OpenWrt
-
-Use these images only on the RG-EW1200G Pro **v1.1** already running compatible OpenWrt. Do not upload an `rzk-ew1200g-pro-*.bin` image through the stock firmware's upgrade page.
-
-1. Back up the router configuration. Connect your computer to a LAN port and keep the router on reliable power.
-2. Download the image and `sha256sums` from the same release. In the download directory, run `sha256sum -c --ignore-missing sha256sums`. Continue only if the downloaded image reports `OK`.
-3. In LuCI, open **System → Backup / Flash Firmware**. Under **Flash new firmware image**, choose the verified `rzk-ew1200g-pro-*.bin` file. Stop if LuCI rejects it. Do not force the upgrade.
-4. Confirm the upgrade and wait for the router to reboot. Leave the power connected while it writes the image.
-
-If you use SSH instead of LuCI, copy the verified image to `/tmp` on the router. Run `sysupgrade -T /tmp/<downloaded-filename>`; only if that succeeds, run `sysupgrade /tmp/<downloaded-filename>`.
+- **Image types:** `rzk-ew1200g-pro-<version>-initramfs-kernel.bin` (RAM-boot first-install image) and `rzk-ew1200g-pro-<version>.bin` (SquashFS sysupgrade image). OpenWrt does not provide a stock web-UI factory image for this router.
 
 ## First installation
 
-RZK Piso Wifi does not provide a factory image for this router. OpenWrt's [device support notes](https://github.com/openwrt/openwrt/commit/0f0aadcff4f1a1853e3dfe6bad707383a3acd1c4) describe a separate first installation for v1.1. The steps above begin after OpenWrt is installed.
+Use these steps only on the RG-EW1200G Pro **v1.1**. Do not upload either `rzk-ew1200g-pro-*.bin` file through the stock Ruijie web upgrade page.
+
+1. Download both the `initramfs-kernel.bin` image, the `sysupgrade` image (`rzk-ew1200g-pro-<version>.bin`), and `sha256sums` from the same release.
+2. In the download directory, run `sha256sum -c --ignore-missing sha256sums`. Continue only if both files report `OK`.
+3. Follow OpenWrt's [device support notes](https://github.com/openwrt/openwrt/commit/0f0aadcff4f1a1853e3dfe6bad707383a3acd1c4) for v1.1 to boot the verified `rzk-ew1200g-pro-<version>-initramfs-kernel.bin` image over U-Boot / TFTP into RAM.
+4. Once the router boots into the initramfs OpenWrt system, flash the verified SquashFS sysupgrade image (`rzk-ew1200g-pro-<version>.bin`) using the **Upgrade from OpenWrt** steps below to write it permanently to flash.
+
+## Upgrade from OpenWrt
+
+Use the SquashFS sysupgrade image (`rzk-ew1200g-pro-<version>.bin`) on an RG-EW1200G Pro **v1.1** already running compatible OpenWrt (including the initramfs boot above).
+
+1. Back up the router configuration. Connect your computer to a LAN port and keep the router on reliable power.
+2. Download the sysupgrade image and `sha256sums` from the same release. In the download directory, run `sha256sum -c --ignore-missing sha256sums`. Continue only if the downloaded image reports `OK`.
+3. In LuCI, open **System → Backup / Flash Firmware**. Under **Flash new firmware image**, choose the verified `rzk-ew1200g-pro-<version>.bin` file. Stop if LuCI rejects it. Do not force the upgrade.
+4. Confirm the upgrade and wait for the router to reboot. Leave the power connected while it writes the image.
+
+If you use SSH instead of LuCI, copy the verified sysupgrade image to `/tmp` on the router. Run `sysupgrade -T /tmp/<downloaded-filename>`; only if that succeeds, run `sysupgrade /tmp/<downloaded-filename>`.
 
 Upgrade references: [OpenWrt upgrade guide](https://openwrt.org/docs/guide-user/installation/generic.sysupgrade) and [OpenWrt 24.10.8 sysupgrade command](https://github.com/openwrt/openwrt/blob/v24.10.8/package/base-files/files/sbin/sysupgrade).
 
