@@ -33,6 +33,6 @@ Upgrade references: [OpenWrt upgrade guide](https://openwrt.org/docs/guide-user/
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/rzk-ew1200g-pro-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/sha256sums) | `6f7658269669b05e2c9c94425759b10124621e89e7da8b3fc88a66828d1c49bc` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/rzk-ew1200g-pro-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/sha256sums) | `f5130fb24de198b31bf37fd1e5f05d4c4d836f62161d5cd5517b75bd1bcb750b` |
 | Beta (initramfs) | `1.2.17-beta` | [Initramfs](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/rzk-ew1200g-pro-1.2.17-beta-initramfs-kernel.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/sha256sums) | `f8ea0f0367190658f1fa562425d1ccbc63d361b6505a3b004b8d6007acb150e4` |
 <!-- /release-downloads -->
