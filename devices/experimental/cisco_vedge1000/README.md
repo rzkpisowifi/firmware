@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-cisco_vedge1000-1.2.8-beta%2Bc6ab7d0-squashfs-sysupgrade.tar) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `58eb5202df33fba55b5fd7bf0c8d9015894c40aac142b2a191d571a1597d1a50` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips64_octeonplus/rzk-cisco_vedge1000-1.2.17-beta-squashfs-sysupgrade.tar) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips64_octeonplus/sha256sums) | `8999a1e3ae09af856fb84d0320bc98ed71fd2b756e1d35a9023b5a39529c6ec1` |
 <!-- /release-downloads -->

@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-ubnt_edgerouter-lite-1.2.8-beta%2Bc6ab7d0-squashfs-sysupgrade.tar) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `7562505852c40d810c33fce0f7b4b477df207ac280352d5b6e1ae229a0e46837` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips64_octeonplus/rzk-ubnt_edgerouter-lite-1.2.17-beta-squashfs-sysupgrade.tar) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips64_octeonplus/sha256sums) | `b5af3be791a26b961562a6fd6dbdf2b6b1135f245140f5c19d167f784ab10fda` |
 <!-- /release-downloads -->
