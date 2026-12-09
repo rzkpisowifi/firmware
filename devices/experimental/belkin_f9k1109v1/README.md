@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_74kc/rzk-belkin_f9k1109v1-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_74kc/sha256sums) | `87be5bff83c1c87cd7a05d11dc9e7e455cd34195ea6c7fa41033675508bb1a1c` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_74kc/rzk-belkin_f9k1109v1-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_74kc/sha256sums) | `f8a290a52337d5232ae919244fdd99f7610e4dbd8a7d16eca5b453f9f49e655a` |
 <!-- /release-downloads -->

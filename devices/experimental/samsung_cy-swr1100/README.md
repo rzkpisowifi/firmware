@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_74kc/rzk-samsung_cy-swr1100-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_74kc/sha256sums) | `da82057aeebc2e12bedf88dd485d0e6d151eae0bb1ea8d8cdc8a2cf57cf1492f` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_74kc/rzk-samsung_cy-swr1100-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_74kc/sha256sums) | `3e83baa1ccfac63b3e5cfcea9024906aec3f3bc28b27b1bdfdac7f47720059a7` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_74kc/rzk-samsung_cy-swr1100-1.2.17-beta-squashfs-factory.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mipsel_74kc/sha256sums) | `ee7dea52c1b5b8f179d871d53c6dc800e7dccc341c7491d983a8af23f185ac25` |
 <!-- /release-downloads -->
