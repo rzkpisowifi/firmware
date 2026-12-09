@@ -21,5 +21,5 @@ The [OpenWrt device page](https://openwrt.org/toh/xunlong/orange_pi_r1_plus) has
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_generic/rzk-orangepi-r1-plus-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_generic/sha256sums) | `98f8febc5eacd532a15abfb53c7f2e672efadc436ae2ff23135ced07695418b1` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_generic/rzk-orangepi-r1-plus-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_generic/sha256sums) | `cb28743c4e736a0d0364aa62aa1a3131d88852f15f62692442a5837e184fa726` |
 <!-- /release-downloads -->

@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_generic/rzk-pine64_rockpro64-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_generic/sha256sums) | `6d16d927a98efa3f96bfe455525e82281f6deffa5411af82477f0ef180daeecc` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_generic/rzk-pine64_rockpro64-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_generic/sha256sums) | `6e43a55ef5328735e3e25b70dbdf66f91ce7215c79d9eaedab720da33c9da177` |
 <!-- /release-downloads -->
