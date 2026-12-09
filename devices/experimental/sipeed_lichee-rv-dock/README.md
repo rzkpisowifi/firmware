@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-riscv64_riscv64/rzk-sipeed_lichee-rv-dock-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-riscv64_riscv64/sha256sums) | `68b28c66d0159643ca0016a1427bafa72cda847266eba217172282133e96b512` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-riscv64_riscv64/rzk-sipeed_lichee-rv-dock-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-riscv64_riscv64/sha256sums) | `a6c759e8caf8c929da39912a3c5bb862d96f62bd3cb919998d2f8a5adf8e0a68` |
 <!-- /release-downloads -->
