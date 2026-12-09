@@ -22,3 +22,11 @@ If you use SSH instead of LuCI, copy the verified image to `/tmp` on the router.
 RZK Piso Wifi does not provide a factory image for this router. OpenWrt's [device support notes](https://github.com/openwrt/openwrt/commit/0f0aadcff4f1a1853e3dfe6bad707383a3acd1c4) describe a separate first installation for v1.1. The steps above begin after OpenWrt is installed.
 
 Upgrade references: [OpenWrt upgrade guide](https://openwrt.org/docs/guide-user/installation/generic.sysupgrade) and [OpenWrt 24.10.8 sysupgrade command](https://github.com/openwrt/openwrt/blob/v24.10.8/package/base-files/files/sbin/sysupgrade).
+
+## Release downloads
+
+<!-- release-downloads -->
+| Channel | Portal version | Image | Checksums | SHA-256 |
+| --- | --- | --- | --- | --- |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/rzk-ew1200g-pro-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/main-beta-1.2.17-beta/sha256sums) | `cacfa06a45727ce5ac55e0786b59802208257c8964834a7cdbcbd2c8c99ec018` |
+<!-- /release-downloads -->
