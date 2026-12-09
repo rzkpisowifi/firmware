@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-toradex_apalis-1.2.8-beta%2Bc6ab7d0-squashfs.sysupgrade.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `8ac2b8d6d1143af4864574c4ae1478b3ee6426eb4492ab848d37ad289df75639` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_neon/rzk-toradex_apalis-1.2.17-beta-squashfs.sysupgrade.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9_neon/sha256sums) | `bb6b9fc8891ec0a9e0d98f115de1c318f0b674ff34a1bdb7c3bf6255ffc3521c` |
 <!-- /release-downloads -->
