@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-bananapi_bpi-r4-poe-1.2.8-beta%2Bc6ab7d0-squashfs-sysupgrade.itb) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `9432ddfb76113d0ff8c37d71d609b9a95c2909785c66e490bdd5fc305dd86917` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-bananapi_bpi-r4-poe-1.2.17-beta-squashfs-sysupgrade.itb) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `f784a67c2d9d813b7f252135aec360f735da546d47b4e24695694d74d9465e0d` |
 <!-- /release-downloads -->

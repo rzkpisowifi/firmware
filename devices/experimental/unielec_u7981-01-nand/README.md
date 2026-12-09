@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-unielec_u7981-01-nand-1.2.8-beta%2Bc6ab7d0.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `a04305db6e410b28fe5e9a0160a6ef450f6280b18642c3bfe21765d3bd068580` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-unielec_u7981-01-nand-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `54f4a75d60d812274c139b3e9640ecf458f59917c1615743d96cdc3494c0ff8b` |
 <!-- /release-downloads -->

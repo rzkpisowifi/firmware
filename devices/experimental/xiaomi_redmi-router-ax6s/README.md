@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-xiaomi_redmi-router-ax6s-1.2.8-beta%2Bc6ab7d0-squashfs-sysupgrade.itb) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `0626fa9ea6a2dec92f4dae144025e55d6a2f659ed81bf46f4cc51fa8aa2e0a6a` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-xiaomi_redmi-router-ax6s-1.2.17-beta-squashfs-sysupgrade.itb) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `1c75ff3a7afc208809737474a11d67668ae2157221fa39016e5b537272570487` |
 <!-- /release-downloads -->
