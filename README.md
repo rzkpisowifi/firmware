@@ -9,7 +9,7 @@ Choose the image for your exact device model and hardware revision. GitHub Relea
 | --- | --- | --- | --- |
 | [Ruijie RG-EW1200G Pro v1.1](devices/main/ruijie_rg-ew1200g-pro-v1.1/) | `ramips/mt7621` | — | — |
 
-669 more devices are experimental; see [DEVICES.md](DEVICES.md).
+1033 more devices are experimental; see [DEVICES.md](DEVICES.md).
 <!-- /devices -->
 
 ## Channels
