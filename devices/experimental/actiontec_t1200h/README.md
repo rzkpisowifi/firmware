@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/rzk-actiontec_t1200h-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/sha256sums) | `7ee297853583545d69760db4cbb08cb11fffb898224477e2e09eb704ee33076a` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/rzk-actiontec_t1200h-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/sha256sums) | `7c8176b83bbb2823e6c886f331fcf17c98089cba567c6101b2c9729eb0ca7f9e` |
 <!-- /release-downloads -->

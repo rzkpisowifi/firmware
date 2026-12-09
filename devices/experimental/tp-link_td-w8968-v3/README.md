@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/rzk-tp-link_td-w8968-v3-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/sha256sums) | `9b9d8df93d5a75c604e06c32bf9fe3c47a5e23f5d4b44c9101909369890c4721` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/rzk-tp-link_td-w8968-v3-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/sha256sums) | `ae7f408d68edb14d5f1588c3952b48419ee80200fbf42ed1a3d971ffbe1ceb75` |
 <!-- /release-downloads -->

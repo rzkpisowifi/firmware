@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/rzk-sercomm_shg2500-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/sha256sums) | `950e3cb4903f4e6611c96fa0a8ec8a9ac91e68dfc4c7228d2803b14e829fa390` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/rzk-sercomm_shg2500-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/sha256sums) | `fdb083cb85d12b598bed390071a84dbb061d6f33612acebda0c951aa562297c5` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/rzk-sercomm_shg2500-1.2.17-beta-squashfs-factory.img) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/sha256sums) | `1ab9bee62f8064542c227942ca525a6f3cd1d79c9ea9db3630746a17e2d14020` |
 <!-- /release-downloads -->
