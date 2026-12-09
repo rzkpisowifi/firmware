@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-arcadyan_ar7516-1.2.8-beta%2Bc6ab7d0.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `40062bd2e6becc48fe75054dab3ee0ee3d13066a8de3b6111ca33a3600fa07c3` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/rzk-arcadyan_ar7516-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-mips_mips32/sha256sums) | `970dcf0c3ea0b3b1ddccf986de8818698179ebb50cb7d1b10f059497ffbbc764` |
 <!-- /release-downloads -->
