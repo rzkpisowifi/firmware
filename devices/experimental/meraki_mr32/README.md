@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-meraki_mr32-1.2.8-beta%2Bc6ab7d0-squashfs.sysupgrade.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `fc2cf81d0207751dfe2db916f280c650679d92221fafeaa3cdfef5d166c37c96` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9/rzk-meraki_mr32-1.2.17-beta-squashfs.sysupgrade.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_cortex-a9/sha256sums) | `036389aa3c5975aa05363307abfb663fed6bf7a5b3c2ac74dbac13aa79a2d18b` |
 <!-- /release-downloads -->
