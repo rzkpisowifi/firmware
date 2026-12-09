@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_8548/rzk-ocedo_panda-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_8548/sha256sums) | `0230be699cd2aa326db5305f6e829ccc17e3e81bb83dcaa93115fbac3463867b` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_8548/rzk-ocedo_panda-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_8548/sha256sums) | `fa3eae5bf7b1b4be517fd39aa9aa35490739062057b3879a01eaf2d6d196b51b` |
 <!-- /release-downloads -->
