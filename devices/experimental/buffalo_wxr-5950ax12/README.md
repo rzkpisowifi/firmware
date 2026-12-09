@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-buffalo_wxr-5950ax12-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `da65e22c7e9fb0935f5c13a51dc073f9ce67e4397912ee31cf4c0cc4f9383472` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-buffalo_wxr-5950ax12-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `bdafa3df68da7f53e7d9c00fa91365bb36a0b135d97c8e686405076b1253787f` |
 <!-- /release-downloads -->

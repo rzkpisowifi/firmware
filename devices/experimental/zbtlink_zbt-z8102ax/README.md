@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-zbtlink_zbt-z8102ax-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `b521b8bfcdb1463c074efc84399ed3d581d61966acea140cc0da596d8ea45033` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-zbtlink_zbt-z8102ax-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `b9ec21774b5297c37e992984fc4b4810a0890cb1280ffb84f2dbed401a1552e5` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-zbtlink_zbt-z8102ax-1.2.17-beta-squashfs-factory.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `d135de1117d6df3583db7ef1973be47deb8bfb90ab23d2d6e28ac66797106666` |
 <!-- /release-downloads -->

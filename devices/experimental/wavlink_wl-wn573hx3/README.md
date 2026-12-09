@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-wavlink_wl-wn573hx3-1.2.17-beta-squashfs-WN573HX3-sysupgrade.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `501ef3d2a8c2fadfbe1257f2ac5e533904c4742ac7d669a7089c7378e3858887` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-wavlink_wl-wn573hx3-1.2.17-beta-squashfs-WN573HX3-sysupgrade.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `a1a33e283c0ef6735ecf5a1004bd9d872ec7655d0458b42edae6cd06abbfdc74` |
 <!-- /release-downloads -->

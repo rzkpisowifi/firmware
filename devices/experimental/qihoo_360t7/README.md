@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-qihoo_360t7-1.2.17-beta-squashfs-sysupgrade.itb) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `4c7bc784f9df1fa88fb636912f7e78533349c25a3c042110631e1e39f5b53879` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-qihoo_360t7-1.2.17-beta-squashfs-sysupgrade.itb) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `97635d75bd5d4b2405d4907c8c641ea14a6db3ccb317d881615a17306bc4dec6` |
 <!-- /release-downloads -->

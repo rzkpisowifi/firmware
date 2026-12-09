@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-tplink_tl-xdr6086-1.2.17-beta-squashfs-sysupgrade.itb) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `a0f9f34215f5a99764583e6cc72518b717c3fa7a677b2a04d87099864ae727d4` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-tplink_tl-xdr6086-1.2.17-beta-squashfs-sysupgrade.itb) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `79c0b1830f423703c52a3b8935ff0f04ae3ebbb6ecd4403eae5b567eab087c05` |
 <!-- /release-downloads -->

@@ -21,5 +21,5 @@ The [OpenWrt 24.10.8 profile and image list](https://downloads.openwrt.org/relea
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-orangepi-zero2-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `5c38ce5d073961ed352665b569eb6c34ce200e692522063d57693cc3030824d1` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-orangepi-zero2-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `21e8ddac73746960c782dd5adbfbcaafae74d71f5abd3a533949dd310ab5cab3` |
 <!-- /release-downloads -->

@@ -14,5 +14,7 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-rpi-3-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `f26c9c6fd33f5654a82e53ebd494c558462a92b11e97e917592a45d27b931853` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-rpi-3-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `27c1851613272a830dd182eafe3f556bdf0039d1030d099675893ac1a4d413dd` |
+| Beta (factory) | `1.2.17-beta` | [Factory (img.gz)](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-rpi-3-1.2.17-beta-squashfs-factory.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `1e46e977c48f0a6ea2bfc41141857e3b1bf9af0544e86d0660c14449a0666846` |
+| Beta (factory) | `1.2.17-beta` | [Factory (img.gz)](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/rzk-rpi-3-1.2.17-beta-ext4-factory.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_cortex-a53/sha256sums) | `d944542e9ed98fbba8a685992e00c23193ac7b8ac7d55a0521bdd48b1dd4fb5a` |
 <!-- /release-downloads -->
