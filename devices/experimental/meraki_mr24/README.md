@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_464fp/rzk-meraki_mr24-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_464fp/sha256sums) | `4142bec3a6bc034eb9c49bbd864e3806260c9e397a3be55cce699a2f48495ec6` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_464fp/rzk-meraki_mr24-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_464fp/sha256sums) | `ee8f8db21be8e58e7b44c4ac620bc0719b3b5c4bc51d40955b0a0e9568fcd135` |
 <!-- /release-downloads -->

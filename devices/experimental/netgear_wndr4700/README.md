@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_464fp/rzk-netgear_wndr4700-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_464fp/sha256sums) | `51a179283f02ac3c27d8027eb8e9c9e73e162759972244a4c66f5108d57a3088` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_464fp/rzk-netgear_wndr4700-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_464fp/sha256sums) | `0aeb1e248301e40e5b05738cb186a686aad56a71260cf94ad4050ed45f0fc2f1` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_464fp/rzk-netgear_wndr4700-1.2.17-beta-squashfs-factory.img) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-powerpc_464fp/sha256sums) | `529c5f5bb52f206076ab9af090e15676554c33ecebfe909d353e7f02493b6772` |
 <!-- /release-downloads -->
