@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-x86_64/rzk-x86-64-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-x86_64/sha256sums) | `899b31a82f705014e7f2d5cc37b03807341dea814709b8970a1a67036f57b52d` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-x86_64/rzk-x86-64-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-x86_64/sha256sums) | `d6bfd8032aef0d1a8a8d43ce216024213cd4e626043264babd870156a790ffea` |
 <!-- /release-downloads -->
