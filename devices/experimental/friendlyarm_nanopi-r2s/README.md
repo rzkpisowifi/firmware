@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.8-beta+c6ab7d0` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/rzk-friendlyarm_nanopi-r2s-1.2.8-beta%2Bc6ab7d0.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.8-beta_c6ab7d0/sha256sums) | `24aeedcfed2141a86894c135b29fa2ed8898cd46c119112eb976da37f0cba16f` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_generic/rzk-friendlyarm_nanopi-r2s-1.2.17-beta.img.gz) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-aarch64_generic/sha256sums) | `3eaea3c286c1f97c87be7d5fffd373f23be7027a68c37f1cc3477f0dbc000989` |
 <!-- /release-downloads -->
