@@ -14,5 +14,6 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_xscale/rzk-cisco_on100-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_xscale/sha256sums) | `e704bdca570d39f66dbf05e28b874bb9f5c6a473a84606ed89b4e8e1c6ced02a` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_xscale/rzk-cisco_on100-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_xscale/sha256sums) | `04d85eac77dfeaaebbf30702c97b769077530331901a72d1e38987ce57bf46b6` |
+| Beta (factory) | `1.2.17-beta` | [Factory](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_xscale/rzk-cisco_on100-1.2.17-beta-squashfs-factory.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_xscale/sha256sums) | `7b2fc9152edc9f640fe0cc7ae1a365d6bc4a57dc615c0b035c14f4d440e8b28a` |
 <!-- /release-downloads -->

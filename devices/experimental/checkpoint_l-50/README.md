@@ -14,5 +14,5 @@ We have not verified a first-install procedure for this model. Do not flash the 
 <!-- release-downloads -->
 | Channel | Portal version | Image | Checksums | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_xscale/rzk-checkpoint_l-50-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_xscale/sha256sums) | `02244abde7094da694b49f2f5e690a8e0b27aa42801b836aaf25bb848ecebb1b` |
+| Beta | `1.2.17-beta` | [Download](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_xscale/rzk-checkpoint_l-50-1.2.17-beta.bin) | [sha256](https://github.com/rzkpisowifi/firmware/releases/download/beta-1.2.17-beta-arm_xscale/sha256sums) | `eb15bb4e2cbaf8cdde4a5fcb11c09b6b87f08b71b7c29b23b51008c7d19f6b53` |
 <!-- /release-downloads -->
